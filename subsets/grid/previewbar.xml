@@ -69,10 +69,12 @@
     <text name="md_developer" ifSubset="gameBar:yes">
       <x>0.68</x>
       <size>0.12 0.05</size>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.0225</fontSize>
     </text>
     <text name="md_genre">
       <color>969696</color>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.0225</fontSize>
       <alignment>right</alignment>
       <pos>0.81 0.89</pos>
@@ -110,6 +112,7 @@
       <size>0.30 0.185</size>
       <size ifSubset="gameBar:yes">0.26 0.2</size>
       <h ifHelpPrompts="false">0.25</h>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.025</fontSize>
       <color>dddddd</color>
       <lineSpacing>1.3</lineSpacing>

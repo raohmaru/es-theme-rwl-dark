@@ -106,6 +106,10 @@
     <fanart>粉丝画</fanart>
     <animationsSubsetName>过渡动画</animationsSubsetName>
     <gameSplashSubsetName>游戏启动画面</gameSplashSubsetName>
-    <gameNameSubsetName>游戏名称</gameNameSubsetName>
+    <gameNameSubsetName>游戏名称
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

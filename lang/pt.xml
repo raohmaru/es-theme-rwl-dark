@@ -106,6 +106,10 @@
     <fanart>Fanarte</fanart>
     <animationsSubsetName>Animações de transição</animationsSubsetName>
     <gameSplashSubsetName>Ecrã de apresentação do jogo</gameSplashSubsetName>
-    <gameNameSubsetName>Nome do jogo</gameNameSubsetName>
+    <gameNameSubsetName>Nome do jogo
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

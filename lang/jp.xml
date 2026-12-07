@@ -106,6 +106,10 @@
     <fanart>ファンアート</fanart>
     <animationsSubsetName>トランジションアニメーション</animationsSubsetName>
     <gameSplashSubsetName>ゲームのスプラッシュ画面</gameSplashSubsetName>
-    <gameNameSubsetName>ゲーム名</gameNameSubsetName>
+    <gameNameSubsetName>ゲーム名
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

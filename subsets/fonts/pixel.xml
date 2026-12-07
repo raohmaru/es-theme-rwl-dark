@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <fontRegular>./art/fonts/Silkscreen-Regular.ttf</fontRegular>
+    <fontBold>./art/fonts/Silkscreen-Bold.ttf</fontBold>
+    <fontCondensed>./art/fonts/Silkscreen-Regular.ttf</fontCondensed>
+    <fontCondensedBold>./art/fonts/Silkscreen-Bold.ttf</fontCondensedBold>
+    <batteryIndicatorX>0.916</batteryIndicatorX>
+  </variables>
+</theme>

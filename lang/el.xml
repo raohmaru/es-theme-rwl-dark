@@ -106,6 +106,10 @@
     <fanart>φαντασία</fanart>
     <animationsSubsetName>Κινούμενες εικόνες μετάβασης</animationsSubsetName>    
     <gameSplashSubsetName>Οθόνη εκκίνησης παιχνιδιού</gameSplashSubsetName>
-    <gameNameSubsetName>Όνομα παιχνιδιού</gameNameSubsetName>
+    <gameNameSubsetName>Όνομα παιχνιδιού
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

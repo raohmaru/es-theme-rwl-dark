@@ -106,6 +106,10 @@
     <fanart>팬아트</fanart>
     <animationsSubsetName>전환 애니메이션</animationsSubsetName>
     <gameSplashSubsetName>게임 스플래시 화면</gameSplashSubsetName>
-    <gameNameSubsetName>게임 이름</gameNameSubsetName>
+    <gameNameSubsetName>게임 이름
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

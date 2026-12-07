@@ -11,8 +11,9 @@ originally based on: "simple" by nils bonenberger
   <view name="screen">
     <text name="clock">
       <color>999999FF</color>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.021</fontSize>
-      <pos>0.94 0.012</pos>
+      <pos>0.94 0.011</pos>
       <fontSize verticalScreen="true">0.028</fontSize>
       <pos verticalScreen="true">0.90 0.012</pos>
       <size verticalScreen="true">0.09 0.0275</size>
@@ -47,7 +48,7 @@ originally based on: "simple" by nils bonenberger
       <color>FFFFFFA0</color>
     </batteryIndicator>
     <batteryIndicator name="batteryIndicator" if="${global.clock}">
-      <pos>0.93 0.012</pos>
+      <pos>${batteryIndicatorX} 0.012</pos>
     </batteryIndicator>
     <batteryIndicator name="batteryIndicator" tinyScreen="true">
       <pos>0.915 0.013</pos>

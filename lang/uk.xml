@@ -106,6 +106,10 @@
     <fanart>Фанарт</fanart>
     <animationsSubsetName>анімації переходів</animationsSubsetName>
     <gameSplashSubsetName>Екран заставки гри</gameSplashSubsetName>
-    <gameNameSubsetName>Назва гри</gameNameSubsetName>
+    <gameNameSubsetName>Назва гри
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

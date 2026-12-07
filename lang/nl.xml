@@ -106,6 +106,10 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>Overgangsanimaties</animationsSubsetName>
     <gameSplashSubsetName>Spelscherm</gameSplashSubsetName>
-    <gameNameSubsetName>Spelnaam</gameNameSubsetName>
+    <gameNameSubsetName>Spelnaam
+    <!-- Fonts -->
+    <subset.fontFamily>Font</subset.fontFamily>
+    <fontDefault>Default</fontDefault>
+    <fontPixel>Pixel</fontPixel>
   </variables>  
 </theme>

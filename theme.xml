@@ -69,6 +69,7 @@ languages and missing systems (batocera v36): by maioni
     <fontCondensed>./art/fonts/CabinCondensed-Regular.ttf</fontCondensed>
     <fontCondensedBold>./art/fonts/CabinCondensed-Bold.ttf</fontCondensedBold>
     <fontPlayers>./art/fonts/players.ttf</fontPlayers>
+    <batteryIndicatorX>0.925</batteryIndicatorX>
   </variables>
   <include>./lang/en.xml</include> <!-- Always include en as it's the default -->
   <include lang="ar">./lang/ar.xml</include>
@@ -102,6 +103,12 @@ languages and missing systems (batocera v36): by maioni
     <include name="violet"  displayName="${violet}">./subsets/colorsets/violet.xml</include>
     <include name="orange"  displayName="${orange}">./subsets/colorsets/orange.xml</include>
     <include name="gray" displayName="${gray}">./subsets/colorsets/gray.xml</include>
+  </subset>
+  
+  <!-- Fonts  -->
+  <subset name="font" displayName="${subset.fontFamily}">
+    <include name="default" displayName="${fontDefault}" />
+    <include name="pixel" displayName="${fontPixel}">./subsets/fonts/pixel.xml</include>
   </subset>
 
   <!-- Common views  -->

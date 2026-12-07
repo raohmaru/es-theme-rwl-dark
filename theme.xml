@@ -62,6 +62,10 @@ languages and missing systems (batocera v36): by maioni
     <text>text</text>
     <thumbnail>thumbnail</thumbnail>
     <animatedInfobar>Animated preview bar</animatedInfobar>
+    <fontRegular>./art/fonts/Cabin-Regular.ttf</fontRegular>
+    <fontBold>./art/fonts/Cabin-Bold.ttf</fontBold>
+    <fontCondensedBold>./art/fonts/CabinCondensed-Bold.ttf</fontCondensedBold>
+    <fontPlayers>./art/fonts/players.ttf</fontPlayers>
   </variables>
   <include>./lang/en.xml</include> <!-- Always include en as it's the default --> 
   <include lang="ar">./lang/ar.xml</include>

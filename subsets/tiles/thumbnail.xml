@@ -4,7 +4,7 @@
   <customView name="Tiles">
     <ninepatch name="gridtile.background">
       <edgeColor>00000000</edgeColor>
-      <centerColor>00000000</centerColor>            
+      <centerColor>00000000</centerColor>
     </ninepatch>
     <gridtile name="default">
       <imageColor>00000000</imageColor>

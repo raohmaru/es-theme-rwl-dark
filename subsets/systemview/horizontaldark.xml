@@ -37,7 +37,7 @@
           <visible>!exists({system:logo})</visible>
           <text>{system:fullName}</text>
           <fontSize>0.06</fontSize>
-          <fontPath>./../art/fonts/Cabin-Bold.ttf</fontPath>
+          <fontPath>${fontBold}</fontPath>
           <forceUppercase>false</forceUppercase>
           <color>white</color>
           <glowColor>00000010</glowColor>
@@ -109,7 +109,7 @@
       <color>${baseColor}</color>
       <glowColor>${glowColor}</glowColor>
       <glowSize>2</glowSize>
-      <fontPath>./../../art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <fontSize>0.027</fontSize>
     </text>
     <image name="carousel-shadow" extra="true">

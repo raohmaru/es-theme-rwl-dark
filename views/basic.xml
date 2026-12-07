@@ -51,7 +51,7 @@ originally based on: "simple" by nils bonenberger
       <secondaryColor>F0F0F0</secondaryColor>
       <extraTextColor>555555</extraTextColor>    
       <extraTextSelectedColor>A0A0A0</extraTextSelectedColor>
-      <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.030</fontSize>
       <alignment>center</alignment>
       <horizontalMargin>0.01</horizontalMargin>
@@ -87,7 +87,7 @@ originally based on: "simple" by nils bonenberger
               -->
               <extraTextColor>606060</extraTextColor>
               <verticalAlignment>center</verticalAlignment>
-              <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <multiLine>false</multiLine>
               <autoScrollDelay>250</autoScrollDelay>
               <fontSize>0.026</fontSize>
@@ -105,7 +105,7 @@ originally based on: "simple" by nils bonenberger
               <text>{game:genre}</text>
               <verticalAlignment>center</verticalAlignment>
               <alignment>left</alignment>
-              <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <fontSize>0.016</fontSize>
               <color>A0A0A0</color>
               <multiLine>false</multiLine>
@@ -121,7 +121,7 @@ originally based on: "simple" by nils bonenberger
               <text>{game:publisher}</text>
               <verticalAlignment>center</verticalAlignment>
               <alignment>left</alignment>
-              <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <fontSize>0.016</fontSize>
               <color>A0A0A0</color>
               <multiLine>false</multiLine>
@@ -137,7 +137,7 @@ originally based on: "simple" by nils bonenberger
               <text>{game:stars}</text>
               <verticalAlignment>center</verticalAlignment>
               <alignment>left</alignment>
-              <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <fontSize>0.016</fontSize>
               <color>FFCC00D0</color>
               <multiLine>false</multiLine>

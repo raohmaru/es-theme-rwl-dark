@@ -35,7 +35,7 @@
     </rating>
     <text name="md_players">
       <origin>0.5 0.5</origin>
-      <fontPath>./../art/fonts/players.ttf</fontPath>
+     <fontPath>${fontPlayers}</fontPath>
       <text>1</text>
       <size>0.03 0.03</size>
       <pos>0.976 0.37</pos>
@@ -90,7 +90,7 @@
     </image>
     <text name="md_playcount">
       <origin>0.5 0.5</origin>
-      <fontPath>./../../art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <text>0</text>
       <size>0.03 0.03</size>
       <pos>0.976 0.52</pos>
@@ -100,7 +100,7 @@
     </text>
     <text name="md_gametime">
       <origin>0.5 0.5</origin>
-      <fontPath>./../../art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <text>22</text>
       <size>0.03 0.03</size>
       <pos>0.976 0.54</pos>
@@ -119,7 +119,7 @@
     <text name="system" extra="true">
       <visible>{game:system} != {system:name}</visible>
       <origin>0.5 0.5</origin>
-      <fontPath>./../art/fonts/CabinCondensed-Bold.ttf</fontPath>
+      <fontPath>${fontCondensedBold}</fontPath>
       <text>{game:system}</text>
       <size>0.0495 0.03</size>
       <pos>0.9745 0.76</pos>
@@ -131,17 +131,32 @@
       <zIndex>100</zIndex>
     </text>
     <datetime name="md_releasedate">
+      <visible>false</visible>
       <origin>0.5 1</origin>
       <pos>0.976 0.78</pos>
       <size>0.1 0.035</size>
       <format>%Y</format>
       <color>dddddd</color>
       <forceUppercase>0</forceUppercase>
-      <fontPath>./../art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <rotation>-90</rotation>
       <alignment>left</alignment>
       <fontSize>0.025</fontSize>
     </datetime>
+    <text name="releaseYear" extra="true">
+      <visible>{game:releaseYear} != ""</visible>
+      <text>{game:releaseYear}</text>
+      <origin>0.5 1</origin>
+      <pos>0.976 0.78</pos>
+      <size>0.1 0.035</size>
+      <format>%Y</format>
+      <color>dddddd</color>
+      <forceUppercase>0</forceUppercase>
+      <fontPath>${fontBold}</fontPath>
+      <rotation>-90</rotation>
+      <alignment>left</alignment>
+      <fontSize>0.025</fontSize>
+    </text>
     <image name="md_flag">
       <origin>0.5 0</origin>
       <pos>0.976 0.88</pos>

@@ -120,7 +120,7 @@ Hora do jogo: {binding:gameTime}</text>
 游戏时间: {binding:gameTime}</text>
       <alignment>left</alignment>
       <verticalAlignment>center</verticalAlignment>
-      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.020</fontSize>
       <lineSpacing>1.5</lineSpacing>
       <pos>1 0.72</pos>

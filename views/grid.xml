@@ -66,7 +66,7 @@ originally based on: "simple" by nils bonenberger
     </image>
 -->
         <text name="md_players">
-            <fontPath>./art/fonts/players.ttf</fontPath>
+            <fontPath>${fontPlayers}</fontPath>
             <text>1</text>
             <size>0.025 0.035</size>
             <pos>0.01 0.837</pos>

@@ -47,7 +47,7 @@ originally based on: "simple" by nils bonenberger
       <size>0.98 0.126</size>
       <alignment>center</alignment>
       <fontSize>0.055</fontSize>
-      <fontPath>${themePath}/art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <color>${baseColor}</color>
       <color>FAFAFA</color>
       <glowColor>${glowColor}</glowColor>
@@ -103,7 +103,7 @@ originally based on: "simple" by nils bonenberger
       <color>B0B0B0</color>
       <alignment>center</alignment>
       <fontSize>0.016</fontSize>
-      <fontPath>${themePath}/art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <forceUppercase>true</forceUppercase>
       <zIndex>200</zIndex>
     </text>

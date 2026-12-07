@@ -36,7 +36,7 @@
           <color>D0D0D0</color>
           <verticalAlignment>center</verticalAlignment>
 <alignment>center</alignment>
-          <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+          <fontPath>${fontRegular}</fontPath>
           <multiLine>false</multiLine>
           <fontSize>0.020</fontSize>
         </text>-->
@@ -142,7 +142,7 @@
               <visible>!exists({system:logo})</visible>
               <text>{system:fullName}</text>
               <fontSize>0.06</fontSize>
-              <fontPath>${themePath}/art/fonts/Cabin-Bold.ttf</fontPath>
+              <fontPath>${fontBold}</fontPath>
               <forceUppercase>false</forceUppercase>
               <color>white</color>
               <glowOffset>1 1</glowOffset>

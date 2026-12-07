@@ -51,7 +51,7 @@
     <text name="gridtile">
       <color>D0D0D000</color>
       <backgroundColor>00000000</backgroundColor>
-      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.026</fontSize>
       <alignment>center</alignment>
       <singleLineScroll>false</singleLineScroll>

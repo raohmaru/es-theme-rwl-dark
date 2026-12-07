@@ -242,7 +242,7 @@ originally based on: "simple" by nils bonenberger
           <!--<text>{grid:label}</text>-->
           <text>{game:name}</text>
           <color>FFFFFFA0</color>
-          <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+          <fontPath>${fontRegular}</fontPath>
           <fontSize>0.020</fontSize>
           <alignment>center</alignment>
           <glowColor>${glowColor}</glowColor>

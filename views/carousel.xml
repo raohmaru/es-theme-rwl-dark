@@ -9,26 +9,9 @@ originally based on: "simple" by nils bonenberger
 <theme defaultView="Icons">
   <formatVersion>7</formatVersion>
   <customView name="Carousel" inherits="grid" tinyScreen="false" displayName="${carouselViewName}">
-    <text name="md_name">
-      <color>ffffffff</color>
-      <pos>0.04 0.76</pos>
-      <size>0.875 0.10</size>
-      <alignment>center</alignment>
-      <glowColor>00000016</glowColor>
-      <glowSize>4</glowSize>
-    </text>
-    <text name="md_developer">
-      <color>808080ff</color>
-      <pos>0.04 0.80</pos>
-      <size>0.875 0.10</size>
-      <alignment>center</alignment>
-      <fontSize>0.020</fontSize>
-      <glowColor>00000016</glowColor>
-      <glowSize>3</glowSize>
-    </text>
     <imagegrid name="gamegrid">
       <pos>0 0.16</pos>
-      <size>1 0.774</size>
+      <size>1 0.874</size>
       <padding>0.05 0.14 0.05 0.30</padding>
       <scrollDirection>horizontal</scrollDirection>
       <autoLayout>5 1</autoLayout>

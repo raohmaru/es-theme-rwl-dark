@@ -285,7 +285,7 @@
                         <origin>0 0</origin>
                         <size>1 0.3</size>
                         <text>{game:nameShort}</text>
-                        <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+                        <fontPath>${fontRegular}</fontPath>
                         <fontSize>0.023</fontSize>
                         <verticalAlignment>bottom</verticalAlignment>
                         <multiLine>false</multiLine>
@@ -301,7 +301,7 @@
                         <text>{game:nameExtra}</text>
                         <extraTextColor>FFFFFF70</extraTextColor>
                         <color>FFFFFFFF</color>
-                        <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+                        <fontPath>${fontRegular}</fontPath>
                         <fontSize>0.016</fontSize>
                         <padding>0 0 0 0.08</padding>
                         <verticalAlignment>bottom</verticalAlignment>
@@ -318,7 +318,7 @@
                         <size>0 1</size>
                         <text>{game:stars}</text>
                         <color>FFCC00D0</color>
-                        <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+                        <fontPath>${fontRegular}</fontPath>
                         <fontSize>0.016</fontSize>
                         <glowColor>00000040</glowColor>
                         <glowSize>1</glowSize>
@@ -330,7 +330,7 @@
                         <size>0 1</size>
                         <text>"[" + {game:system} + "]"</text>
                         <color>FFFFFF70</color>
-                        <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+                        <fontPath>${fontRegular}</fontPath>
                         <fontSize>0.016</fontSize>
                         <verticalAlignment>top</verticalAlignment>
                         <multiLine>false</multiLine>
@@ -341,7 +341,7 @@
                       <size>1 0.52</size>
                       <text>{game:desc}</text>
                       <color>FFFFFFA0</color>
-                      <fontPath>./art/fonts/Cabin-Regular.ttf</fontPath>
+                      <fontPath>${fontRegular}</fontPath>
                       <fontSize>0.018</fontSize>
                       <autoScroll>false</autoScroll>
                       <multiLine>true</multiLine>

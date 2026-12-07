@@ -21,7 +21,7 @@ originally based on: "simple" by nils bonenberger
     </image>
 
     <text name="logoText">
-      <fontPath>./../art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <fontSize>0.06</fontSize>
       <color>FFFFFFFF</color>
       <glowColor>00000010</glowColor>
@@ -88,7 +88,7 @@ originally based on: "simple" by nils bonenberger
         <text>${system.sortedBy}</text>
         <alignment>left</alignment>
         <verticalAlignment>top</verticalAlignment>
-        <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+        <fontPath>${fontRegular}</fontPath>
         <fontSize>0.060</fontSize>
         <pos>0.029 0.037</pos>
         <size>0.942 0.28</size>
@@ -105,7 +105,7 @@ originally based on: "simple" by nils bonenberger
         <text>${system.fullName}</text>
         <alignment>left</alignment>
         <verticalAlignment>top</verticalAlignment>
-        <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+        <fontPath>${fontRegular}</fontPath>
         <fontSize>0.028</fontSize>
         <pos>0.03 0.12</pos>
         <pos verticalScreen="true">0.03 0.10</pos>         
@@ -123,7 +123,7 @@ originally based on: "simple" by nils bonenberger
         <text>${system.releaseYearOrNull}</text>
         <alignment>left</alignment>
         <verticalAlignment>top</verticalAlignment>
-        <fontPath>./../art/fonts/Cabin-Regular.ttf</fontPath>
+        <fontPath>${fontRegular}</fontPath>
         <fontSize>0.024</fontSize>
         <pos>0.03 0.165</pos>
         <pos verticalScreen="true">0.03 0.127</pos>         

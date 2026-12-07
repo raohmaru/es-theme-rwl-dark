@@ -23,7 +23,7 @@
       <size>0.489 0.9</size>
       <alignment>center</alignment>
       <horizontalMargin>0.00</horizontalMargin>
-      <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+      <fontPath>${fontRegular}</fontPath>
       <fontSize>0.028</fontSize>
       <scrollSound>${themePath}/art/sounds/scroll.wav</scrollSound>
       <scrollbarColor>96969620</scrollbarColor>
@@ -59,7 +59,7 @@
               <text>{system:fullName}</text>
               <extraTextColor>606060</extraTextColor>
               <verticalAlignment>center</verticalAlignment>
-              <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <multiLine>false</multiLine>
               <autoScrollDelay>250</autoScrollDelay>
               <fontSize>0.026</fontSize>
@@ -77,7 +77,7 @@
               <text>{system:manufacturer}</text>
               <verticalAlignment>center</verticalAlignment>
               <alignment>left</alignment>
-              <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <fontSize>0.016</fontSize>
               <color>A0A0A0</color>
               <multiLine>false</multiLine>
@@ -86,7 +86,7 @@
               <text>{system:hardwareType}.proper()</text>
               <verticalAlignment>center</verticalAlignment>
               <alignment>left</alignment>
-              <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <fontSize>0.016</fontSize>
               <color>A0A0A0</color>
               <multiLine>false</multiLine>
@@ -95,7 +95,7 @@
               <text>{system:releaseYear}</text>
               <verticalAlignment>center</verticalAlignment>
               <alignment>left</alignment>
-              <fontPath>${themePath}/art/fonts/Cabin-Regular.ttf</fontPath>
+              <fontPath>${fontRegular}</fontPath>
               <fontSize>0.016</fontSize>
               <color>A0A0A0</color>
               <multiLine>false</multiLine>

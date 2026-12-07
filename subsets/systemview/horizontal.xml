@@ -41,7 +41,7 @@
         <glowSize>1</glowSize>
       
       <reflexion>0.20 0.0</reflexion>
-      <fontPath>./../../art/fonts/Cabin-Bold.ttf</fontPath>
+      <fontPath>${fontBold}</fontPath>
       <fontSize>0.027</fontSize>
       
      <!-- <pos>0.03 0.32</pos>

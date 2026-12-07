@@ -106,5 +106,6 @@
     <fanart>Fã-arte</fanart>
     <animationsSubsetName>Animações de transição</animationsSubsetName>
     <gameSplashSubsetName>Tela de abertura do jogo</gameSplashSubsetName>
+    <gameNameSubsetName>Nome do jogo</gameNameSubsetName>
   </variables>  
 </theme>

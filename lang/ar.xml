@@ -106,5 +106,6 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>الانتقالات</animationsSubsetName>
     <gameSplashSubsetName>شاشة البداية للعبة</gameSplashSubsetName>
+    <gameNameSubsetName>اسم اللعبة</gameNameSubsetName>
   </variables>  
 </theme>

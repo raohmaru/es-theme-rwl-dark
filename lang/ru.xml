@@ -106,5 +106,6 @@
     <fanart>Фанарт</fanart>
     <animationsSubsetName>Анимация перехода</animationsSubsetName>
     <gameSplashSubsetName>Заставка игры</gameSplashSubsetName>
+    <gameNameSubsetName>Название игры</gameNameSubsetName>
   </variables>  
 </theme>

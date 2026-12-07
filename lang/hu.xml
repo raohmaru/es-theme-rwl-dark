@@ -106,5 +106,6 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>Átmenet animációk</animationsSubsetName>
     <gameSplashSubsetName>Játék kezdőképernyője</gameSplashSubsetName>
+    <gameNameSubsetName>Játék neve</gameNameSubsetName>
   </variables>  
 </theme>

@@ -106,5 +106,6 @@
     <fanart>ファンアート</fanart>
     <animationsSubsetName>トランジションアニメーション</animationsSubsetName>
     <gameSplashSubsetName>ゲームのスプラッシュ画面</gameSplashSubsetName>
+    <gameNameSubsetName>ゲーム名</gameNameSubsetName>
   </variables>  
 </theme>

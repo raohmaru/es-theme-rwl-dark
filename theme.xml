@@ -36,6 +36,7 @@ languages and missing systems (batocera v36): by maioni
     <logosSubsetName>Logos</logosSubsetName>
     <thumbnailSubsetName>Thumbnails</thumbnailSubsetName>
     <gameSplashSubsetName>Game Splash Screen</gameSplashSubsetName>
+    <gameNameSubsetName>Game Name</gameNameSubsetName>
     <systemViewExInfos>Extended system informations</systemViewExInfos>
     <animationsSubsetName>Transition Animations</animationsSubsetName>
     <hideselectionSubsetName>Hide selection</hideselectionSubsetName>
@@ -262,6 +263,10 @@ languages and missing systems (batocera v36): by maioni
   <subset name="thumbnailtiles" displayName="${thumbnailSubsetName}" appliesTo="Tiles">
     <include name="yes" displayName="${yes}"/>
     <include name="no" displayName="${no}">./subsets/tiles/thumbnail.xml</include>
+  </subset>
+  <subset name="carouselgamename" displayName="${gameNameSubsetName}" appliesTo="Carousel">
+    <include name="yes" displayName="${yes}">./subsets/carousel/gamename.xml</include>
+    <include name="no" displayName="${no}" />
   </subset>
   <subset name="carouselimagesource" displayName="${gamecarouseltype}" appliesTo="gamecarousel">
     <include name="marquee" displayName="${marquee}">./subsets/carouselimagesource/marquee.xml</include>

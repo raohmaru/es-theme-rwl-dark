@@ -106,5 +106,6 @@
     <fanart>φαντασία</fanart>
     <animationsSubsetName>Κινούμενες εικόνες μετάβασης</animationsSubsetName>    
     <gameSplashSubsetName>Οθόνη εκκίνησης παιχνιδιού</gameSplashSubsetName>
+    <gameNameSubsetName>Όνομα παιχνιδιού</gameNameSubsetName>
   </variables>  
 </theme>

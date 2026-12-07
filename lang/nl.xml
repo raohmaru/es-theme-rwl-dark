@@ -106,5 +106,6 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>Overgangsanimaties</animationsSubsetName>
     <gameSplashSubsetName>Spelscherm</gameSplashSubsetName>
+    <gameNameSubsetName>Spelnaam</gameNameSubsetName>
   </variables>  
 </theme>

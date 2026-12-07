@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>Blinking edges</blinkBorderSubsetName>
     <videosSubsetName>Vídeos</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Thumbnails</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Thumbnails</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>Image source for Carousel</gamecarouseltype>
     <marquee>Marquee</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>Content Background</contentBackground>
     <fanart>Fanart</fanart>
     <animationsSubsetName>Transition animations</animationsSubsetName>
-  </variables>  
+    <gameSplashSubsetName>Game Splash Screen</gameSplashSubsetName>
+  </variables>
 </theme>

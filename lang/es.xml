@@ -96,6 +96,7 @@
     <blinkBorderSubsetName>Bordes parpadeantes</blinkBorderSubsetName>
     <videosSubsetName>Vídeos</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Miniaturas</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Miniaturas</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>Fuente de imagen de carrusel</gamecarouseltype>
     <marquee>Marquesina</marquee>
@@ -106,5 +107,6 @@
     <contentBackground>Fuente de la imagen de fondo</contentBackground>
     <fanart>Fanart</fanart>
     <animationsSubsetName>Animaciones de transición</animationsSubsetName>
+    <gameSplashSubsetName>Pantalla de presentación del juego</gameSplashSubsetName>
   </variables>  
 </theme>

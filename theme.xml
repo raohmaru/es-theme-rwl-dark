@@ -35,6 +35,7 @@ languages and missing systems (batocera v36): by maioni
     <videosSubsetName>Videos</videosSubsetName>
     <logosSubsetName>Logos</logosSubsetName>
     <thumbnailSubsetName>Thumbnails</thumbnailSubsetName>
+    <gameSplashSubsetName>Game Splash Screen</gameSplashSubsetName>
     <systemViewExInfos>Extended system informations</systemViewExInfos>
     <animationsSubsetName>Transition Animations</animationsSubsetName>
     <hideselectionSubsetName>Hide selection</hideselectionSubsetName>
@@ -67,7 +68,7 @@ languages and missing systems (batocera v36): by maioni
     <fontCondensedBold>./art/fonts/CabinCondensed-Bold.ttf</fontCondensedBold>
     <fontPlayers>./art/fonts/players.ttf</fontPlayers>
   </variables>
-  <include>./lang/en.xml</include> <!-- Always include en as it's the default --> 
+  <include>./lang/en.xml</include> <!-- Always include en as it's the default -->
   <include lang="ar">./lang/ar.xml</include>
   <include lang="ca">./lang/ca.xml</include>
   <include lang="de">./lang/de.xml</include>
@@ -87,7 +88,7 @@ languages and missing systems (batocera v36): by maioni
   <include lang="br">./lang/br.xml</include>
   <include lang="ru">./lang/ru.xml</include>
   <include lang="uk">./lang/ru.xml</include>
-  <include lang="zh">./lang/zh.xml</include> 
+  <include lang="zh">./lang/zh.xml</include>
 
   <!-- Colorsets  -->
   <subset name="colorset" displayName="${subset.colorset}">
@@ -105,7 +106,7 @@ languages and missing systems (batocera v36): by maioni
   <include>./views/menu.xml</include>
   <include>./views/screen.xml</include>
   <include>./views/system.xml</include>
-  
+
   <!-- Subset option for System extended informations -->
   <subset name="subsetSystemInfoEx" displayName="${systemViewExInfos}" tinyScreen="false">
     <include name="yes" displayName="${yes}">./subsets/extendedinfo.xml</include>
@@ -157,8 +158,8 @@ languages and missing systems (batocera v36): by maioni
   <include>./views/boxes.xml</include>
   <include>./views/carousel.xml</include>
   <include>./views/tiles.xml</include>
-  <include>./views/icons.xml</include>  
-  
+  <include>./views/icons.xml</include>
+
   <!-- Subset option for blur effects -->
   <subset name="blurfx" displayName="${subset.blurfx}" ifArch="windows,x86_64" tinyScreen="false">
     <include name="yes" displayName="${yes}">./subsets/blurfx.xml</include>
@@ -183,12 +184,24 @@ languages and missing systems (batocera v36): by maioni
   <include>./layouts/${system.theme}.xml</include>
   <!-- Layout when help is disabled -->
   <include ifHelpPrompts="false">./layouts/nohelp.xml</include>
+  
+  <!-- Subset option for transition animations -->
+  <subset name="storyboards" displayName="${animationsSubsetName}">
+    <include name="yes" displayName="${yes}">./subsets/storyboards.xml</include>
+    <include name="no" displayName="${no}"/>
+  </subset>
+  
+  <!-- Subset option for game splash -->
+  <subset name="gameSplash" displayName="${gameSplashSubsetName}">
+    <include name="yes" displayName="${yes}" />
+    <include name="no" displayName="${no}">./subsets/no-gamesplash.xml</include>
+  </subset>
 
   <!-- add game info bar -->
   <subset name="gameBar" displayName="${gameBar}" appliesTo="detailed,grid,Tiles,Icons,Carousel,Boxes">
     <include name="yes" displayName="${yes}">./subsets/gameinfobar.xml</include>
     <include name="no" displayName="${no}"/>
-	</subset>
+  </subset>
 
   <!-- Layout for small screens -->
   <subset tinyScreen="true" name="optimizesmallscreens" displayName="${optimizesmallscreensSubsetName}">
@@ -222,7 +235,7 @@ languages and missing systems (batocera v36): by maioni
     <include name="no" displayName="${no}"/>
     <include ifNotArch="windows,x86,x86_64,odroidc4,odroidxu4" name="yes" displayName="${yes}">./subsets/animatedpreview.xml</include>
   </subset>
-  
+
   <!-- Subset options for Tiles view -->
   <subset tinyScreen="false" name="glowsel" displayName="${glowSubsetName}" appliesTo="Tiles, Icons">
     <include name="yes" displayName="${yes}"/>
@@ -245,23 +258,19 @@ languages and missing systems (batocera v36): by maioni
   <subset name="marqueetiles" displayName="${logosSubsetName}" appliesTo="Tiles">
     <include name="yes" displayName="${yes}">./subsets/tiles/marquee.xml</include>
     <include name="no" displayName="${no}"/>
-  </subset> 
+  </subset>
   <subset name="thumbnailtiles" displayName="${thumbnailSubsetName}" appliesTo="Tiles">
     <include name="yes" displayName="${yes}"/>
     <include name="no" displayName="${no}">./subsets/tiles/thumbnail.xml</include>
-  </subset>  
- 	<subset name="carouselimagesource" displayName="${gamecarouseltype}" appliesTo="gamecarousel">
-		<include name="marquee" displayName="${marquee}">./subsets/carouselimagesource/marquee.xml</include>
-		<include name="image" displayName="${image}">./subsets/carouselimagesource/image.xml</include>
-		<include name="text" displayName="${text}">./subsets/carouselimagesource/text.xml</include>
-		<include name="thumbnail" displayName="${thumbnail}">./subsets/carouselimagesource/thumbnail.xml</include>
-	</subset>
-  <subset name="storyboards" displayName="${animationsSubsetName}">
-    <include name="yes" displayName="${yes}">./subsets/storyboards.xml</include>
-    <include name="no" displayName="${no}"/>
+  </subset>
+  <subset name="carouselimagesource" displayName="${gamecarouseltype}" appliesTo="gamecarousel">
+    <include name="marquee" displayName="${marquee}">./subsets/carouselimagesource/marquee.xml</include>
+    <include name="image" displayName="${image}">./subsets/carouselimagesource/image.xml</include>
+    <include name="text" displayName="${text}">./subsets/carouselimagesource/text.xml</include>
+    <include name="thumbnail" displayName="${thumbnail}">./subsets/carouselimagesource/thumbnail.xml</include>
   </subset>
 
   <!-- Add content view at end as it requires the subsets to be loaded -->
-  <include>./views/content.xml</include>  
+  <include>./views/content.xml</include>
   <include>./layouts/${system.theme}_2.xml</include>
 </theme>

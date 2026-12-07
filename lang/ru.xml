@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>Мигающие края</blinkBorderSubsetName>
     <videosSubsetName>Видео</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Эскизы</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Миниатюры</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>Источник изображения в карусели</gamecarouseltype>
     <marquee>Логотип</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>Контентный фон</contentBackground>
     <fanart>Фанарт</fanart>
     <animationsSubsetName>Анимация перехода</animationsSubsetName>
+    <gameSplashSubsetName>Заставка игры</gameSplashSubsetName>
   </variables>  
 </theme>

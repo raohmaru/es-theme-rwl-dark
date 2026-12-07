@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>깜박이는 가장자리</blinkBorderSubsetName>
     <videosSubsetName>동영상</videosSubsetName>
     <logosSubsetNamegamecarouseltype>썸네일</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>썸네일</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>캐러셀의 이미지 소스</gamecarouseltype>
     <marquee>큰 천막</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>콘텐츠 배경</contentBackground>
     <fanart>팬아트</fanart>
     <animationsSubsetName>전환 애니메이션</animationsSubsetName>
+    <gameSplashSubsetName>게임 스플래시 화면</gameSplashSubsetName>
   </variables>  
 </theme>

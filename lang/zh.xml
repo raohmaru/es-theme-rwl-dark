@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>闪烁边缘</blinkBorderSubsetName>
     <videosSubsetName>视频</videosSubsetName>
     <logosSubsetNamegamecarouseltype>缩略图</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>缩略图</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>旋转图片来源</gamecarouseltype>
     <marquee>选框</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>内容背景</contentBackground>
     <fanart>粉丝画</fanart>
     <animationsSubsetName>过渡动画</animationsSubsetName>
+    <gameSplashSubsetName>游戏启动画面</gameSplashSubsetName>
   </variables>  
 </theme>

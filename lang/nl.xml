@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>Knipperende randen</blinkBorderSubsetName>
     <videosSubsetName>Video's</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Miniaturen</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Miniaturen</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>Carrousel-afbeeldingsbron</gamecarouseltype>
     <marquee>Marquee</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>Inhoud Achtergrond</contentBackground>
     <fanart>Fanart</fanart>
     <animationsSubsetName>Overgangsanimaties</animationsSubsetName>
+    <gameSplashSubsetName>Spelscherm</gameSplashSubsetName>
   </variables>  
 </theme>

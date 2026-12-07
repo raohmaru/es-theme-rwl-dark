@@ -1,43 +1,97 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <theme>
   <formatVersion>7</formatVersion>
+  <include>${themePath}/theme.xml</include>
+    
   <view name="splash">
     <splash name="splash">
       <backgroundColor>000000FF</backgroundColor>
     </splash>
+    
     <image name="background">
       <pos>0.5 0.5</pos>
       <origin>0.5 0.5</origin>
       <minSize>1 1</minSize>
       <roundCorners>0</roundCorners>
       <linearSmooth>false</linearSmooth>
-      <color>A0A0A0FF</color>
-    </image>
-    <text name="label">
       <color>FFFFFFFF</color>
+      <visible>false</visible>
+    </image>
+    
+    <!-- <image name="background-overlay" extra="true"> -->
+      <!-- <tile>false</tile> -->
+      <!-- <linearSmooth>true</linearSmooth> -->
+      <!-- <path>./art/overlay.png</path> -->
+      <!-- <color>FFFFFFFF</color> -->
+      <!-- <pos>0.5 0.5</pos> -->
+      <!-- <origin>0.5 0.5</origin> -->
+      <!-- <minSize>1 1</minSize> -->
+      <!-- <zIndex>5</zIndex> -->
+    <!-- </image> -->
+
+    <image name="background-splash" extra="true" ifSubset="gameSplash:yes">
+      <path>./art/gamesplash.png</path>
+      <pos>0.5 0.5</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>1</maxSize>
+      <minSize>1</minSize>
+      <color>FFFFFF33</color>
+      <zIndex>5</zIndex>
+    </image>
+    
+    <image name="system-splash" extra="true" ifSubset="gameSplash:yes">
+      <path>{game:system:logo}</path>
+      <pos>0.5 0.15</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.1 0.1</maxSize>
+      <zIndex>6</zIndex>
+      <linearSmooth>true</linearSmooth>
+    </image>
+    
+    <image name="logo-splash" extra="true" ifSubset="gameSplash:yes">
+      <path>{game:marquee}</path>
+      <pos>0.5 0.5</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.35 0.25</maxSize>
+      <zIndex>6</zIndex>
+      <linearSmooth>true</linearSmooth>
+    </image>
+    
+    <text name="label" ifSubset="gameSplash:yes">
+      <pos>0.5 0.5</pos>
+      <origin>0.5 0.5</origin>
+      <color>FFFFFFFF</color>
+      <fontPath>${fontBold}</fontPath>
       <fontSize>0.07</fontSize>
       <glowColor>00000020</glowColor>
       <glowSize>2</glowSize>
       <glowOffset>1</glowOffset>
+      <visible>empty({game:marquee})</visible>
     </text>
-    <image name="backgroundFade" extra="true">
-      <tile>false</tile>
-      <linearSmooth>true</linearSmooth>
-      <path>./art/overlay.png</path>
-      <color>FFFFFFFF</color>
-      <pos>0.5 0.5</pos>
+    
+    <text name="label" ifSubset="gameSplash:no">
+      <visible>false</visible>
+    </text>
+
+    <text name="loading" extra="true" ifSubset="gameSplash:yes">
       <origin>0.5 0.5</origin>
-      <minSize>1 1</minSize>
-      <zIndex>16</zIndex>
-    </image>
-    <image name="darken" extra="true">
-      <path>./art/white.png</path>
-      <pos>0 0.7</pos>
-      <origin>0 0</origin>
-      <size>1 0.3</size>
-      <color>00000000</color>
-      <colorEnd>000000F0</colorEnd>
-      <zIndex>8</zIndex>
-    </image>
+      <pos>0.5 0.9</pos>
+      <alignment>center</alignment>
+      <color>FFFFFFFF</color>
+      <fontPath>${fontBold}</fontPath>
+      <fontSize>0.02</fontSize>
+      <glowColor>00000020</glowColor>
+      <glowSize>2</glowSize>
+      <glowOffset>1</glowOffset>
+      <forceUppercase>true</forceUppercase>
+      <text>Loading</text>
+      <text lang="pt">Carregando</text>
+      <text lang="fr">Chargement</text>
+      <text lang="es">Cargando</text>
+      <text lang="de">Wird Geladen</text>
+      <text lang="it">Caricamento</text>
+      <text lang="pt">Carregando</text>
+      <zIndex>6</zIndex>
+    </text>
   </view>
 </theme>

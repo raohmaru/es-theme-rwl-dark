@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>Villogó élek</blinkBorderSubsetName>
     <videosSubsetName>Vídeók</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Bélyegképek</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Bélyegképek</thumbnailSubsetName>
     <!-- Körforgó tartalomtípusának beállításai -->
     <gamecarouseltype>Körforgó képforrása</gamecarouseltype>
     <marquee>Plakát</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>Téma háttér</contentBackground>
     <fanart>Fanart</fanart>
     <animationsSubsetName>Átmenet animációk</animationsSubsetName>
+    <gameSplashSubsetName>Játék kezdőképernyője</gameSplashSubsetName>
   </variables>  
 </theme>

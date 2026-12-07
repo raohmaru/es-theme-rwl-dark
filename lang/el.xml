@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>Περίγραμμα που αναβοσβήνουν</blinkBorderSubsetName>
     <videosSubsetName>Βίντεο</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Μικρογραφίες</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Μικρογραφίες</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>Πηγή εικόνας καρουζέλ</gamecarouseltype>
     <marquee>Μαρκησία</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>Υπόβαθρο περιεχομένου</contentBackground>
     <fanart>φαντασία</fanart>
     <animationsSubsetName>Κινούμενες εικόνες μετάβασης</animationsSubsetName>    
+    <gameSplashSubsetName>Οθόνη εκκίνησης παιχνιδιού</gameSplashSubsetName>
   </variables>  
 </theme>

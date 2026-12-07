@@ -94,6 +94,7 @@
     <blinkBorderSubsetName>миготливі краї</blinkBorderSubsetName>
     <videosSubsetName>відео</videosSubsetName>
     <logosSubsetNamegamecarouseltype>Мініатюри</logosSubsetNamegamecarouseltype>
+    <thumbnailSubsetName>Мініатюри</thumbnailSubsetName>
     <!-- Subset options for Carousel content type -->
     <gamecarouseltype>Джерело зображення для Каруселі</gamecarouseltype>
     <marquee>намет</marquee>
@@ -104,5 +105,6 @@
     <contentBackground>Зміст Передумови</contentBackground>
     <fanart>Фанарт</fanart>
     <animationsSubsetName>анімації переходів</animationsSubsetName>
+    <gameSplashSubsetName>Екран заставки гри</gameSplashSubsetName>
   </variables>  
 </theme>

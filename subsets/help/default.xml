@@ -5,7 +5,7 @@
     <helpsystem name="help">
       <textColor>7d7d7d</textColor>
       <iconColor>7d7d7d</iconColor>
-      <fontPath>${fontRegular}</fontPath>
+      <fontPath>${fontCondensed}</fontPath>
       <fontSize>0.027</fontSize>
       <pos>0.01 0.965</pos>
       <pos verticalScreen="true">0.5 0.96</pos>

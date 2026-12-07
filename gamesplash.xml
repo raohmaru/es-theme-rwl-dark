@@ -77,7 +77,7 @@
       <origin>0.5 0.5</origin>
       <pos>0.5 0.9</pos>
       <alignment>center</alignment>
-      <color>FFFFFFFF</color>
+      <color>FFFFFF88</color>
       <fontPath>${fontBold}</fontPath>
       <fontSize>0.02</fontSize>
       <glowColor>00000020</glowColor>

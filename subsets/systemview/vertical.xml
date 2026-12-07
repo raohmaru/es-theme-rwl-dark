@@ -21,7 +21,7 @@
 
    <image name="logo">
       <!-- if system2 exists, take this version -->
-      <path verticalScreen="true">./../../art/logos/${system.theme}-w.svg</path>
+      <path verticalScreen="true">${themePath}/art/logos/${system.theme}-w.svg</path>
     </image>
     
     <carousel name="systemcarousel">
@@ -48,7 +48,7 @@
     </carousel>
     
     <image name="carousel-back" extra="true" verticalScreen="true">
-      <path>./../../art/white.png</path>
+      <path>${themePath}/art/white.png</path>
       <color>00000080</color>
       <origin>0 0</origin>
       <pos>0 0.381</pos>
@@ -57,7 +57,7 @@
     </image>
 
     <image name="carousel-topline" extra="true"   verticalScreen="true">
-      <path>./../../art/white.png</path>
+      <path>${themePath}/art/white.png</path>
       <color>${baseColor}</color>
       <origin>0 0</origin>
       <pos>0 0.3817</pos>
@@ -66,7 +66,7 @@
     </image>
 
     <image name="carousel-bottomline" extra="true"  verticalScreen="true">
-      <path>./../../art/white.png</path>
+      <path>${themePath}/art/white.png</path>
       <color>${baseColor}</color>
       <origin>0 0</origin>
       <pos>0 0.6101</pos>
@@ -89,7 +89,7 @@
       <size>0.40 1</size>
       <pos>0.40 1</pos>
       <origin>1 1</origin>
-      <path>./../../art/centerfade_v.png</path>
+      <path>${themePath}/art/centerfade_v.png</path>
       <color>${centerFadeColor}</color>
       <visible>false</visible>
     </image>
@@ -104,7 +104,7 @@
       <pos>0.21 0.2175</pos>
       <size>0.36 0.285</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/darkwheel.png</path>
+      <path>${themePath}/art/darkwheel.png</path>
       <zIndex>12</zIndex>
       <visible verticalScreen="true">false</visible>
     </image>

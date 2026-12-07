@@ -8,8 +8,8 @@
     <cornersOfMedias ifSubset="tileborders:no">0</cornersOfMedias>
     <simpleMode>${system.name} == "retrobat"</simpleMode>
     <favoriteSystem>${system.name} == "favorites"</favoriteSystem>
-    <borderFrame>./../art/framewsel.png</borderFrame>
-    <borderFrame ifSubset="tileborders:no">./../art/framewselsq.png</borderFrame>
+    <borderFrame>${themePath}/art/framewsel.png</borderFrame>
+    <borderFrame ifSubset="tileborders:no">${themePath}/art/framewselsq.png</borderFrame>
     <blinkColor>FFFF80FF</blinkColor>
     <blinkColor ifSubset="blinkborders:no">${baseColor}</blinkColor>
   </variables>
@@ -34,7 +34,7 @@
           <opacity>1</opacity>
           <container>
             <image>
-              <path>./../art/white.png</path>
+              <path>${themePath}/art/white.png</path>
               <pos>0 0</pos>
               <origin>0 0</origin>
               <size>1 1</size>
@@ -53,7 +53,7 @@
                 <visible ifSubset="contentBack:fanart">!exists({game:fanart})</visible>
                 <visible ifSubset="contentBack:none">true</visible>
                 <visible if="${simpleMode}">true</visible>
-                <path>./../art/bg.png</path>
+                <path>${themePath}/art/bg.png</path>
                 <pos>0 0</pos>
                 <origin>0 0</origin>
                 <size>1 1</size>
@@ -85,7 +85,7 @@
               <ninepatch>
                 <pos>0 0</pos>
                 <size>1 1</size>
-                <path>./../art/framew.png</path>
+                <path>${themePath}/art/framew.png</path>
                 <cornerSize>20 20</cornerSize>
                 <padding>-2 -2</padding>
                 <color>000000B0</color>
@@ -98,7 +98,7 @@
                   <animation property="color" from="${blinkColor}" to="${baseColor}" begin="1500" duration="1500" mode="easeOut"/>
                 </storyboard>
                 <storyboard event="deactivate">
-                  <animation property="path" to="./../art/framew.png"/>
+                  <animation property="path" to="${themePath}/art/framew.png"/>
                   <animation property="color" to="000000B0"/>
                   <animation property="padding" to="-2 -2"/>
                   <animation property="cornerSize" to="20 20"/>

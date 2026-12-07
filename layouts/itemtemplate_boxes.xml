@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <!--
-Theme: es-theme-carbon
-author: Fabrice CARUSO
+Theme: es-theme-rwl-dark
+author: Raohmaru
 license: creative commons CC-BY-NC-SA
 originally based on: "Carbon" by Eric Hettervik (Rookervik)
 originally based on: "simple" by nils bonenberger
@@ -28,7 +28,7 @@ originally based on: "simple" by nils bonenberger
       <zIndex>4</zIndex>
     </image>
     <image name="gridtile.overlay">
-      <path>./../art/white.png</path>
+      <path>${themePath}/art/white.png</path>
       <tile>true</tile>
       <pos>0 0</pos>
       <origin>0 0</origin>
@@ -44,7 +44,7 @@ originally based on: "simple" by nils bonenberger
       <zIndex>2</zIndex>
       <roundCorners>${corners}</roundCorners>
       <image name="shade">
-        <path>./../art/bg.png</path>
+        <path>${themePath}/art/bg.png</path>
         <pos>0 0</pos>
         <origin>0 0</origin>
         <size>1 1</size>
@@ -74,7 +74,7 @@ originally based on: "simple" by nils bonenberger
             <pos>0.5 0.5</pos>
             <maxSize>1 1</maxSize>
             <image>
-              <path>./../art/white.png</path>
+              <path>${themePath}/art/white.png</path>
               <pos>0 0</pos>
               <origin>0 0</origin>
               <size>1 1</size>
@@ -93,20 +93,20 @@ originally based on: "simple" by nils bonenberger
               <ninepatch>
                 <pos>0 0</pos>
                 <size>1 1</size>
-                <path>./../art/framew.png</path>
+                <path>${themePath}/art/framew.png</path>
                 <cornerSize>20 20</cornerSize>
                 <padding>-2 -2</padding>
                 <color>000000B0</color>
                 <zIndex>3</zIndex>
                 <storyboard event="activate" repeat="forever">
-                  <animation property="path" to="./../art/framewsel.png"/>
+                  <animation property="path" to="${themePath}/art/framewsel.png"/>
                   <animation property="padding" to="-15 -15"/>
                   <animation property="cornerSize" to="36 36"/>
                   <animation property="color" from="${baseColor}" to="FFFF80FF" duration="1500" mode="easeOut"/>
                   <animation property="color" from="FFFF80FF" to="${baseColor}" begin="1500" duration="1500" mode="easeOut"/>
                 </storyboard>
                 <storyboard event="deactivate">
-                  <animation property="path" to="./../art/framew.png"/>
+                  <animation property="path" to="${themePath}/art/framew.png"/>
                   <animation property="color" to="000000B0"/>
                   <animation property="padding" to="-2 -2"/>
                   <animation property="cornerSize" to="20 20"/>
@@ -123,7 +123,7 @@ originally based on: "simple" by nils bonenberger
               <color>white</color>
               <image name="favoriteIcon">
                 <visible>{game:favorite}</visible>
-                <path>./../art/favorite.png</path>
+                <path>${themePath}/art/favorite.png</path>
                 <pos>0.90 0.08</pos>
                 <origin>0.5 0.5</origin>
                 <maxSize>0.16 0.16</maxSize>
@@ -142,7 +142,7 @@ originally based on: "simple" by nils bonenberger
               <color>white</color>
               <image name="favoriteIcon">
                 <visible>{game:favorite}</visible>
-                <path>./../art/favorite.png</path>
+                <path>${themePath}/art/favorite.png</path>
                 <pos>0.90 0.08</pos>
                 <origin>0.5 0.5</origin>
                 <maxSize>0.16 0.16</maxSize>
@@ -161,7 +161,7 @@ originally based on: "simple" by nils bonenberger
               <color>white</color>
               <image name="favoriteIcon">
                 <visible>{game:favorite}</visible>
-                <path>./../art/favorite.png</path>
+                <path>${themePath}/art/favorite.png</path>
                 <pos>0.90 0.08</pos>
                 <origin>0.5 0.5</origin>
                 <maxSize>0.16 0.16</maxSize>

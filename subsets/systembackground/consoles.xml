@@ -5,9 +5,9 @@
   <include>./animatedcoverssubset.xml</include>
   <view name="system">
     <image name="ControllerOverlay" extra="true">
-      <path>./../../art/consoles/default.png</path>
+      <path>${themePath}/art/consoles/default.png</path>
       <path>{random:image}</path>
-      <path>./../../art/consoles/${system.theme}.png</path>
+      <path>${themePath}/art/consoles/${system.theme}.png</path>
       <linearSmooth>true</linearSmooth>
       <maxSize>0.2 0.33</maxSize>
 
@@ -20,13 +20,13 @@
       <maxSize ifSubset="systemview:imagegrid">0.33 0.19</maxSize>
     </image>
     <image name="ControllerOverlay" extra="true" region="br">
-      <path>./../../art/consoles/br/${system.theme}.png</path>
+      <path>${themePath}/art/consoles/br/${system.theme}.png</path>
     </image>    
     <image name="ControllerOverlay" extra="true" region="jp">
-      <path>./../../art/consoles/jp/${system.theme}.png</path>
+      <path>${themePath}/art/consoles/jp/${system.theme}.png</path>
     </image>
     <image name="ControllerOverlay" extra="true" region="us">
-      <path>./../../art/consoles/us/${system.theme}.png</path>
+      <path>${themePath}/art/consoles/us/${system.theme}.png</path>
     </image>
 
 

@@ -66,6 +66,7 @@ languages and missing systems (batocera v36): by maioni
     <animatedInfobar>Animated preview bar</animatedInfobar>
     <fontRegular>./art/fonts/Cabin-Regular.ttf</fontRegular>
     <fontBold>./art/fonts/Cabin-Bold.ttf</fontBold>
+    <fontCondensed>./art/fonts/CabinCondensed-Regular.ttf</fontCondensed>
     <fontCondensedBold>./art/fonts/CabinCondensed-Bold.ttf</fontCondensedBold>
     <fontPlayers>./art/fonts/players.ttf</fontPlayers>
   </variables>

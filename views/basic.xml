@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <!--
-Theme: es-theme-carbon
-author: Fabrice CARUSO
+Theme: es-theme-rwl-dark
+author: Raohmaru
 license: creative commons CC-BY-NC-SA
 originally based on: "Carbon" by Eric Hettervik (Rookervik)
 originally based on: "simple" by nils bonenberger
@@ -14,12 +14,12 @@ originally based on: "simple" by nils bonenberger
       <size>1 1</size>
       <pos>0 0</pos>
       <origin>0 0</origin>
-      <path>./../art/bg.png</path>
+      <path>${themePath}/art/bg.png</path>
       <color>${backgroundColor}</color>
       <zIndex>10</zIndex>
     </image>
     <image name="consolebk" extra="true" ifSubset="systembackground:consoles">
-      <path>./../art/background/${system.theme}.jpg</path>
+      <path>${themePath}/art/background/${system.theme}.jpg</path>
       <linearSmooth>true</linearSmooth>
       <pos>0.5 0.5</pos>
       <minSize>1 1</minSize>
@@ -28,8 +28,8 @@ originally based on: "simple" by nils bonenberger
       <zIndex>11</zIndex>
     </image>
     <image name="ControllerOverlay" extra="true" ifSubset="systembackground:mini-consoles">
-      <path>./../art/consoles/default.png</path>
-      <path>./../art/consoles/${system.theme}.png</path>
+      <path>${themePath}/art/consoles/default.png</path>
+      <path>${themePath}/art/consoles/${system.theme}.png</path>
       <linearSmooth>true</linearSmooth>
       <pos>0.5 0.5</pos>
       <maxSize>0.5 0.5</maxSize>
@@ -56,7 +56,7 @@ originally based on: "simple" by nils bonenberger
       <alignment>center</alignment>
       <horizontalMargin>0.01</horizontalMargin>
       <forceUppercase>0</forceUppercase>
-      <scrollSound>./../art/sounds/scroll.wav</scrollSound>
+      <scrollSound>${themePath}/art/sounds/scroll.wav</scrollSound>
       <selectorColor>${centerFadeColor}</selectorColor>
       <selectedColor>FFFFFFFF</selectedColor>
       <glowColor>000000A0</glowColor>
@@ -68,7 +68,7 @@ originally based on: "simple" by nils bonenberger
       <scrollbarAlignment>outerright</scrollbarAlignment>
       <itemTemplate>
         <image name="selectionBackground">
-          <path>./../art/white.png</path>
+          <path>${themePath}/art/white.png</path>
           <color>transparent</color>
           <roundCorners>8</roundCorners>
           <storyboard event="activate">

@@ -3,7 +3,7 @@
   <formatVersion>7</formatVersion>
   <view name="grid,detailed,gamecarousel">
     <image name="iconsBk" extra="true" ifHelpPrompts="true" onclick="gameoptions">
-      <path>./../art/filter.png</path>
+      <path>${themePath}/art/filter.png</path>
       <color>00000060</color>
       <colorEnd>000000A0</colorEnd>
       <gradientType>horizontal</gradientType>
@@ -12,14 +12,15 @@
       <size>0.047 0.774</size>
       <zIndex>12</zIndex>
     </image>
-    <image name="iconsLine" extra="true" ifHelpPrompts="true">
-      <path>./../art/white.png</path>
+    <image name="iconsLine" extra="true">
+      <path>${themePath}/art/white.png</path>
       <color>${centerFadeColor}</color>
-      <colorEnd>00000000</colorEnd>
-      <gradientType>horizontal</gradientType>
+      <!-- <colorEnd>00000000</colorEnd> -->
+      <!-- <gradientType>horizontal</gradientType> -->
       <origin>0 0</origin>
       <pos>0.95 0.16</pos>
-      <size>0.05 0.80</size>
+      <size>0.003 0.80</size>
+      <h ifHelpPrompts="false">0.9</h>
       <zIndex>14</zIndex>
     </image>
     <rating name="md_rating">
@@ -35,7 +36,7 @@
     </rating>
     <text name="md_players">
       <origin>0.5 0.5</origin>
-     <fontPath>${fontPlayers}</fontPath>
+      <fontPath>${fontPlayers}</fontPath>
       <text>1</text>
       <size>0.03 0.03</size>
       <pos>0.976 0.37</pos>
@@ -46,7 +47,7 @@
     <image name="md_manual,md_nomanual">
       <origin>0.5 0.5</origin>
       <pos>0.976 0.42</pos>
-      <path>./../art/book.png</path>
+      <path>${themePath}/art/book.png</path>
       <maxSize>0.02 0.03</maxSize>
       <color>dddddd</color>
     </image>
@@ -55,7 +56,7 @@
     </image>
     <image name="md_cheevos,md_notcheevos">
       <origin>0.5 0.5</origin>
-      <path>./../art/icons/Contest.png</path>
+      <path>${themePath}/art/icons/Contest.png</path>
       <pos>0.976 0.47</pos>
       <maxSize>0.02 0.03</maxSize>
       <color>dddddd</color>
@@ -66,7 +67,7 @@
     </image>
     <image name="md_savestate,md_nosavestate">
       <origin>0.5 0.5</origin>
-      <path>./../art/icons/SaveState.png</path>
+      <path>${themePath}/art/icons/SaveState.png</path>
       <pos>0.976 0.52</pos>
       <y ifCheevos="false">0.47</y>
       <maxSize>0.02 0.03</maxSize>
@@ -79,7 +80,7 @@
     <image name="md_kidgame, md_notkidgame">
       <origin>0.5 0.5</origin>
       <pos>0.976 0.57</pos>
-      <path>./../art/kid.svg</path>
+      <path>${themePath}/art/kid.svg</path>
       <maxSize>0.02 0.03</maxSize>
       <color>dddddd</color>
       <zIndex>100</zIndex>
@@ -111,7 +112,7 @@
     <image name="md_hidden">
       <origin>0.5 0.5</origin>
       <pos>0.976 0.92</pos>
-      <path>./../art/hidden.svg</path>
+      <path>${themePath}/art/hidden.svg</path>
       <maxSize>0.02 0.03</maxSize>
       <color>ff0000</color>
       <zIndex>100</zIndex>
@@ -147,7 +148,7 @@
       <visible>{game:releaseYear} != ""</visible>
       <text>{game:releaseYear}</text>
       <origin>0.5 1</origin>
-      <pos>0.976 0.78</pos>
+      <pos>0.976 0.80</pos>
       <size>0.1 0.035</size>
       <format>%Y</format>
       <color>dddddd</color>
@@ -159,67 +160,35 @@
     </text>
     <image name="md_flag">
       <origin>0.5 0</origin>
-      <pos>0.976 0.88</pos>
+      <pos>0.976 0.90</pos>
+      <y ifHelpPrompts="false">0.95</y>      
       <maxSize>0.022 0.05</maxSize>
       <linearSmooth>true</linearSmooth>
     </image>
   </view>
   <!-- DETAILED -->
   <view name="detailed,gamecarousel">
-    <video name="md_video">
-      <pos>0.74 0.39</pos>
-      <maxSize>0.39 0.4</maxSize>
-    </video>
     <control name="md_image">
       <pos>0.74 0.39</pos>
       <maxSize>0.39 0.4</maxSize>
     </control>
-    <text name="md_description">
-      <pos>0.55 0.615</pos>
-      <size>0.38 0.25</size>
-    </text>
-    <!--
-		<image name="developerImage" extra="true">
-			<origin>1 0.5</origin>
-			<pos>0.56 0.64</pos>
-			<path>./../art/icons/copyright.svg</path>
-			<maxSize>0.022 0.022</maxSize>
-			<linearSmooth>true</linearSmooth>
-			<zIndex>100</zIndex>
-		</image>
-	-->
     <text name="md_developer">
-      <pos>0.55 0.88</pos>
+      <pos>0.55 0.895</pos>
+      <y ifHelpPrompts="false">0.95</y>
       <size>0.34 0.035</size>
     </text>
-    <!--
-		<image name="genreImage" extra="true">
-			<origin>1 0.5</origin>
-			<pos>0.57 0.91</pos>
-			<path>./../art/icons/Games.png</path>
-			<maxSize>0.025 0.04</maxSize>
-			<linearSmooth>true</linearSmooth>
-			<zIndex>100</zIndex>
-		</image>
-	-->
     <text name="md_genre">
-      <pos>0.55 0.88</pos>
+      <pos>0.55 0.895</pos>
+      <y ifHelpPrompts="false">0.95</y>
       <size>0.38 0.035</size>
       <alignment>right</alignment>
     </text>
-    <!--
-		<image name="releaseDateImage" extra="true">
-			<visible>false</visible>
-		</image>
--->
     <text name="md_lbl_releasedate">
       <visible>false</visible>
     </text>
     <text name="md_lbl_players">
       <visible>false</visible>
     </text>
-  </view>
-  <view name="detailed,gamecarousel">
     <video name="md_video">
       <pos>0.74 0.45</pos>
       <maxSize>0.39 0.55</maxSize>
@@ -242,5 +211,11 @@
       <pos>0 0.16</pos>
       <size>0.95 0.84</size>
     </imagegrid>
+    <text name="md_name" ifSubset="previewbar:no">
+      <x>0.036</x>
+    </text>
+    <text name="md_developer">
+      <x>0.036</x>
+    </text>
   </customView>
 </theme>

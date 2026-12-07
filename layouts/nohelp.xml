@@ -21,7 +21,8 @@
       <size>0.489 0.804</size>
     </textlist>
     <text name="md_description">
-      <size>0.467 0.21</size>
+      <h>0.21</h>
+      <h ifSubset="gameBar:yes">0.19</h>
     </text>
   </view>
   <view name="grid">
@@ -38,4 +39,15 @@
       <size>0.467 0.21</size>
     </text>
   </view>
+  <view name="grid,detailed,gamecarousel">
+    <text name="releaseYear" extra="true">
+      <y>0.85</y>
+    </text>
+  </view>
+  <customView name="Carousel">
+    <imagegrid name="gamegrid">
+      <pos>0 0.16</pos>
+      <size>1 0.874</size>
+    </imagegrid>
+  </customView>
 </theme>

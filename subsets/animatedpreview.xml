@@ -42,7 +42,7 @@
       <pos>0.53 0.16</pos>
       <size>0.47 0.78</size>
       <origin>0 0</origin>
-      <path>./../art/white.png</path>
+      <path>${themePath}/art/white.png</path>
       <color>FF00FF80</color>
       <zIndex>12</zIndex>
     </image>

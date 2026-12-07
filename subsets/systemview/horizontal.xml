@@ -22,7 +22,7 @@
       <logoPos>-1 0.1</logoPos>
     </carousel>
     <image name="carousel-inner" extra="true">
-      <path>./../../art/carousel.png</path>
+      <path>${themePath}/art/carousel.png</path>
       <color>FFFFFFFF</color>
       <origin>0 0</origin>
       <pos>0 0.3837</pos>
@@ -59,7 +59,7 @@
     -->
     </text>
     <image name="carousel-shadow" extra="true">
-      <path>./../../art/shadow.png</path>
+      <path>${themePath}/art/shadow.png</path>
       <color>FFFFFF40</color>
       <pos>0 0.6162</pos>
       <origin>0 0</origin>
@@ -71,7 +71,7 @@
       <size>1 0.5</size>
       <pos>0.5 0.5</pos>
       <origin>0.5 0.5</origin>
-      <path>./../../art/centerfade.png</path>
+      <path>${themePath}/art/centerfade.png</path>
       <color>${centerFadeColor}</color>
       <zIndex>12</zIndex>
     </image>

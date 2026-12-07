@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <!--
-Theme: es-theme-carbon
-author: Fabrice CARUSO
+Theme: es-theme-rwl-dark
+author: Raohmaru
 license: creative commons CC-BY-NC-SA
 originally based on: "Carbon" by Eric Hettervik (Rookervik)
 originally based on: "simple" by nils bonenberger
@@ -14,7 +14,7 @@ originally based on: "simple" by nils bonenberger
       <size>1 1</size>
       <pos>0 0</pos>
       <origin>0 0</origin>
-      <path>./../art/bg.png</path>
+      <path>${themePath}/art/bg.png</path>
       <color>${backgroundColor}</color>
       <zIndex>10</zIndex>
       <scale>1.10</scale>
@@ -31,34 +31,34 @@ originally based on: "simple" by nils bonenberger
     
     <image name="logo">
       <!-- try png -->
-      <path>./../art/logos/${system.theme}.png</path>
+      <path>${themePath}/art/logos/${system.theme}.png</path>
       <!-- try svg -->
-      <path>./../art/logos/${system.theme}.svg</path>
+      <path>${themePath}/art/logos/${system.theme}.svg</path>
       <!-- check if lang resources exist -->
-      <path>./../art/logos/${system.theme}-${lang}.png</path>
-      <path>./../art/logos/${system.theme}-${lang}.svg</path>
+      <path>${themePath}/art/logos/${system.theme}-${lang}.png</path>
+      <path>${themePath}/art/logos/${system.theme}-${lang}.svg</path>
       <linearSmooth>true</linearSmooth>
     </image>
     <!-- custom collections logos -->
     <image name="logo" if="{system.collection}">
-      <path>./../art/logos/collections/${system.theme}.png</path>
-      <path>./../art/logos/collections/${system.theme}.svg</path>
-      <path>./../art/logos/collections/${system.theme}-w.png</path>
-      <path>./../art/logos/collections/${system.theme}-w.svg</path>
+      <path>${themePath}/art/logos/collections/${system.theme}.png</path>
+      <path>${themePath}/art/logos/collections/${system.theme}.svg</path>
+      <path>${themePath}/art/logos/collections/${system.theme}-w.png</path>
+      <path>${themePath}/art/logos/collections/${system.theme}-w.svg</path>
     </image>
     <!-- ui items listed into region theme settings -->
     <image name="logo" region="eu"/>
     <image name="logo" region="br">
-      <path>./../art/logos/br/${system.theme}.png</path>
-      <path>./../art/logos/br/${system.theme}.svg</path>
+      <path>${themePath}/art/logos/br/${system.theme}.png</path>
+      <path>${themePath}/art/logos/br/${system.theme}.svg</path>
     </image>
     <image name="logo" region="us">
-      <path>./../art/logos/us/${system.theme}.png</path>
-      <path>./../art/logos/us/${system.theme}.svg</path>
+      <path>${themePath}/art/logos/us/${system.theme}.png</path>
+      <path>${themePath}/art/logos/us/${system.theme}.svg</path>
     </image>
     <image name="logo" region="jp">
-      <path>./../art/logos/jp/${system.theme}.png</path>
-      <path>./../art/logos/jp/${system.theme}.svg</path>
+      <path>${themePath}/art/logos/jp/${system.theme}.png</path>
+      <path>${themePath}/art/logos/jp/${system.theme}.svg</path>
     </image>
 
     <image name="BottomBar" extra="static">
@@ -66,7 +66,7 @@ originally based on: "simple" by nils bonenberger
       <size>1 0.065</size>
       <pos>0 1.015</pos>
       <origin>0 1</origin>
-      <path>./../art/bottom.png</path>
+      <path>${themePath}/art/bottom.png</path>
       <color>${bottomBarColor}</color>
       <zIndex>50</zIndex>
     </image>
@@ -75,8 +75,8 @@ originally based on: "simple" by nils bonenberger
       <pos>0.5 0.19</pos>
       <origin>0.5 0.5</origin>
       <maxSize>0.3 0.3</maxSize>
-      <path>./../art/controllers/default.svg</path>
-      <path>./../art/controllers/${system.theme}.svg</path>
+      <path>${themePath}/art/controllers/default.svg</path>
+      <path>${themePath}/art/controllers/${system.theme}.svg</path>
       <color>${baseColor}</color>
       <zIndex>19</zIndex>
       <linearSmooth>true</linearSmooth>

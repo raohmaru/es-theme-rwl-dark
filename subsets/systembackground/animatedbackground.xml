@@ -6,7 +6,7 @@
       <pos>0.5 0.5</pos>
       <size>1.2 2.37</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A028</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -18,7 +18,7 @@
       <pos>0.5 0.5</pos>
       <size>1.23 3</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A009</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -31,7 +31,7 @@
       <pos>0.5 0.5</pos>
       <size>1.2 2.38</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A028</color>
       <zIndex>19</zIndex>
       <storyboard>
@@ -44,7 +44,7 @@
       <pos>0.75 0.5</pos>
       <size>2.38 2.38</size>
       <origin>0.5 0.5</origin>
-      <path>./../../art/background.jpg</path>
+      <path>${themePath}/art/background.jpg</path>
       <color>A0A0A00A</color>
       <zIndex>19</zIndex>
       <storyboard>

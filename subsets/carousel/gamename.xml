@@ -2,10 +2,10 @@
 <theme>
   <formatVersion>7</formatVersion>
   <customView name="Carousel">
-    <imagegrid name="gamegrid">
-      <size>1 0.874</size>
+    <imagegrid name="gamegrid" ifSubset="previewbar:no">
+      <padding>0 0.14 0 0.30</padding>
     </imagegrid>
-    <text name="md_name">
+    <text name="md_name" ifSubset="previewbar:no">
       <color>ffffffff</color>
       <pos>0.06 0.82</pos>
       <size>0.875 0.10</size>
@@ -13,7 +13,7 @@
       <glowColor>00000016</glowColor>
       <glowSize>4</glowSize>
     </text>
-    <text name="md_developer">
+    <text name="md_developer" ifSubset="previewbar:no">
       <color>808080ff</color>
       <pos>0.06 0.86</pos>
       <size>0.875 0.10</size>

@@ -106,10 +106,11 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>Átmenet animációk</animationsSubsetName>
     <gameSplashSubsetName>Játék kezdőképernyője</gameSplashSubsetName>
-    <gameNameSubsetName>Játék neve
+    <gameNameSubsetName>Játék neve</gameNameSubsetName>
     <!-- Fonts -->
-    <subset.fontFamily>Font</subset.fontFamily>
-    <fontDefault>Default</fontDefault>
+    <subset.fontFamily>Betűtípus</subset.fontFamily>
+    <fontDefault>Alapértelmezett</fontDefault>
     <fontPixel>Pixel</fontPixel>
+    <fontDot>Dot</fontDot>
   </variables>  
 </theme>

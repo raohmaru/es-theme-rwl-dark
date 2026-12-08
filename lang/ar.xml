@@ -106,10 +106,11 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>الانتقالات</animationsSubsetName>
     <gameSplashSubsetName>شاشة البداية للعبة</gameSplashSubsetName>
-    <gameNameSubsetName>اسم اللعبة
+    <gameNameSubsetName>اسم اللعبة</gameNameSubsetName>
     <!-- Fonts -->
-    <subset.fontFamily>Font</subset.fontFamily>
-    <fontDefault>Default</fontDefault>
+    <subset.fontFamily>نوع الخط</subset.fontFamily>
+    <fontDefault>افتراضي</fontDefault>
     <fontPixel>Pixel</fontPixel>
+    <fontDot>Dot</fontDot>
   </variables>  
 </theme>

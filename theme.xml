@@ -109,6 +109,7 @@ languages and missing systems (batocera v36): by maioni
   <subset name="font" displayName="${subset.fontFamily}">
     <include name="default" displayName="${fontDefault}" />
     <include name="pixel" displayName="${fontPixel}">./subsets/fonts/pixel.xml</include>
+    <include name="dot" displayName="${fontDot}">./subsets/fonts/dot.xml</include>
   </subset>
 
   <!-- Common views  -->

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <fontRegular>./art/fonts/Geo-Regular.ttf</fontRegular>
+    <fontBold>./art/fonts/Geo-Regular.ttf</fontBold>
+    <fontCondensed>./art/fonts/Geo-Regular.ttf</fontCondensed>
+    <fontCondensedBold>./art/fonts/Geo-Regular.ttf</fontCondensedBold>
+    <!-- <batteryIndicatorX>0.916</batteryIndicatorX> -->
+  </variables>
+</theme>

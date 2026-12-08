@@ -106,10 +106,11 @@
     <fanart>Fanart</fanart>
     <animationsSubsetName>Transition animations</animationsSubsetName>
     <gameSplashSubsetName>Game Splash Screen</gameSplashSubsetName>
-    <gameNameSubsetName>Game Name
+    <gameNameSubsetName>Game Name</gameNameSubsetName>
     <!-- Fonts -->
     <subset.fontFamily>Font</subset.fontFamily>
     <fontDefault>Default</fontDefault>
     <fontPixel>Pixel</fontPixel>
+    <fontDot>Dot</fontDot>
   </variables>
 </theme>

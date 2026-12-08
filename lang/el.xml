@@ -106,10 +106,11 @@
     <fanart>φαντασία</fanart>
     <animationsSubsetName>Κινούμενες εικόνες μετάβασης</animationsSubsetName>    
     <gameSplashSubsetName>Οθόνη εκκίνησης παιχνιδιού</gameSplashSubsetName>
-    <gameNameSubsetName>Όνομα παιχνιδιού
+    <gameNameSubsetName>Όνομα παιχνιδιού</gameNameSubsetName>
     <!-- Fonts -->
-    <subset.fontFamily>Font</subset.fontFamily>
-    <fontDefault>Default</fontDefault>
+    <subset.fontFamily>Γραμματοσειρά</subset.fontFamily>
+    <fontDefault>Προεπιλογή</fontDefault>
     <fontPixel>Pixel</fontPixel>
+    <fontDot>Dot</fontDot>
   </variables>  
 </theme>

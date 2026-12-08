@@ -13,9 +13,10 @@ originally based on: "simple" by nils bonenberger
       <color>999999FF</color>
       <fontPath>${fontRegular}</fontPath>
       <fontSize>0.021</fontSize>
-      <pos>0.94 0.011</pos>
       <fontSize verticalScreen="true">0.028</fontSize>
+      <pos>0.94 0.011</pos>
       <pos verticalScreen="true">0.90 0.012</pos>
+      <size>0.045 0.03</size>
       <size verticalScreen="true">0.09 0.0275</size>
       <color verticalScreen="true">FFFFFFA0</color>
       <alignment>right</alignment>
@@ -48,7 +49,7 @@ originally based on: "simple" by nils bonenberger
       <color>FFFFFFA0</color>
     </batteryIndicator>
     <batteryIndicator name="batteryIndicator" if="${global.clock}">
-      <pos>${batteryIndicatorX} 0.012</pos>
+      <pos>0.925 0.012</pos>
     </batteryIndicator>
     <batteryIndicator name="batteryIndicator" tinyScreen="true">
       <pos>0.915 0.013</pos>

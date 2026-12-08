@@ -113,9 +113,8 @@
       <size ifSubset="gameBar:yes">0.26 0.2</size>
       <h ifHelpPrompts="false">0.25</h>
       <fontPath>${fontRegular}</fontPath>
-      <fontSize>0.025</fontSize>
+      <fontSize>0.022</fontSize>
       <color>dddddd</color>
-      <lineSpacing>1.3</lineSpacing>
     </text>
     <rating name="md_rating" ifSubset="gameBar:no">
       <pos>0.8 0.2275</pos>

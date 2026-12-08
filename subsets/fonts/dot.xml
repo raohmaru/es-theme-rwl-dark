@@ -6,6 +6,5 @@
     <fontBold>./art/fonts/Geo-Regular.ttf</fontBold>
     <fontCondensed>./art/fonts/Geo-Regular.ttf</fontCondensed>
     <fontCondensedBold>./art/fonts/Geo-Regular.ttf</fontCondensedBold>
-    <!-- <batteryIndicatorX>0.916</batteryIndicatorX> -->
   </variables>
 </theme>

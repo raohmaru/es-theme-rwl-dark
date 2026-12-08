@@ -68,7 +68,6 @@ languages and missing systems (batocera v36): by maioni
     <fontCondensed>./art/fonts/CabinCondensed-Regular.ttf</fontCondensed>
     <fontCondensedBold>./art/fonts/CabinCondensed-Bold.ttf</fontCondensedBold>
     <fontPlayers>./art/fonts/players.ttf</fontPlayers>
-    <batteryIndicatorX>0.925</batteryIndicatorX>
   </variables>
   <include>./lang/en.xml</include> <!-- Always include en as it's the default -->
   <include lang="ar">./lang/ar.xml</include>

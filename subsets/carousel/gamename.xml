@@ -9,6 +9,7 @@
       <color>ffffffff</color>
       <pos>0.06 0.82</pos>
       <size>0.875 0.10</size>
+      <fontPath>${fontRegular}</fontPath>
       <alignment>center</alignment>
       <glowColor>00000016</glowColor>
       <glowSize>4</glowSize>
@@ -17,6 +18,7 @@
       <color>808080ff</color>
       <pos>0.06 0.86</pos>
       <size>0.875 0.10</size>
+      <fontPath>${fontRegular}</fontPath>
       <alignment>center</alignment>
       <fontSize>0.020</fontSize>
       <glowColor>00000016</glowColor>

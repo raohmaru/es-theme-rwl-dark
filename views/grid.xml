@@ -125,6 +125,7 @@ originally based on: "simple" by nils bonenberger
         <text name="gridtile">
             <color>FFFFFF80</color>
             <backgroundColor>00000000</backgroundColor>
+            <fontPath>${fontRegular}</fontPath>
             <fontSize>0.022</fontSize>
             <alignment>center</alignment>
             <size>1 0.24</size>

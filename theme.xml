@@ -285,5 +285,4 @@ languages and missing systems (batocera v36): by maioni
 
   <!-- Add content view at end as it requires the subsets to be loaded -->
   <include>./views/content.xml</include>
-  <include>./layouts/${system.theme}_2.xml</include>
 </theme>

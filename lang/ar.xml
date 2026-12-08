@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>ألعاب الفيديو</systembackground.consoles>
     <systembackground.miniconsoles>ألعاب الفيديو المصغرة</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>متحكمات الكربون</systembackground.carboncontrollers> <!-- don't sure -->
+    <systembackground.controllers>متحكمات الكربون</systembackground.controllers> <!-- don't sure -->
     <systembackground.simple>البسطاء</systembackground.simple><!-- don't sure -->
     <systembackground.randomvideo>فيديو عشوائي</systembackground.randomvideo>
     <systembackground.randomfanart>فن هواة عشوائي</systembackground.randomfanart>

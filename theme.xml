@@ -124,9 +124,9 @@ languages and missing systems (batocera v36): by maioni
   <!-- Subset options for screen -->
   <subset name="systemview" displayName="${systemViewName}">
     <include name="darkened" displayName="${systemview.darkened}">./subsets/systemview/horizontaldark.xml</include>
-    <include name="imagegrid" displayName="${systemview.gridName}">./subsets/systemview/imagegrid.xml</include>
     <include name="horizontal" displayName="${systemview.horizontal}">./subsets/systemview/horizontal.xml</include>
     <include name="transparent" displayName="${systemview.transparent}" tinyScreen="false">./subsets/systemview/transparent.xml</include>
+    <include name="imagegrid" displayName="${systemview.gridName}">./subsets/systemview/imagegrid.xml</include>
     <include name="simple" displayName="${systemview.simple}">./subsets/systemview/verticalone.xml</include>
     <include name="vertical"  displayName="${systemview.vertical}">./subsets/systemview/vertical.xml</include>
     <include name="wheel" displayName="${systemview.wheel}">./subsets/systemview/wheel.xml</include>
@@ -136,9 +136,9 @@ languages and missing systems (batocera v36): by maioni
   <subset name="systembackground" displayName="${systemBackgroundName}">
     <!--<include tinyScreen="false" name="mini-consoles" displayName="${systembackground.miniconsoles}">./subsets/systembackground/consoles.xml</include>-->
     <!-- change default for small screens -->
-    <include name="consoles" displayName="${systembackground.consoles}">./subsets/systembackground/batomachines.xml</include>
-    <include name="mini-consoles" displayName="${systembackground.miniconsoles}">./subsets/systembackground/consoles.xml</include> <!-- tinyScreen="true" -->
-    <include name="carbon controllers" displayName="${systembackground.carboncontrollers}">./subsets/systembackground/animatedbackgroundsubset.xml</include>
+    <include name="consoles" displayName="${systembackground.consoles}">./subsets/systembackground/consoles.xml</include>
+    <include name="mini-consoles" displayName="${systembackground.miniconsoles}">./subsets/systembackground/mini-consoles.xml</include> <!-- tinyScreen="true" -->
+    <include name="controllers" displayName="${systembackground.controllers}">./subsets/systembackground/controllers.xml</include>
     <include name="simple" displayName="${systembackground.simple}">./subsets/systembackground/simple.xml</include>
     <include name="random video" displayName="${systembackground.randomvideo}">./subsets/systembackground/video.xml</include>
     <include name="random fanart" displayName="${systembackground.randomfanart}">./subsets/systembackground/fanart.xml</include>

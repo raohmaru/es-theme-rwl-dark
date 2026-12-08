@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>비디오 게임</systembackground.consoles>
     <systembackground.miniconsoles>미니 비디오 게임</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>탄소 제어</systembackground.carboncontrollers>
+    <systembackground.controllers>탄소 제어</systembackground.controllers>
     <systembackground.simple>단순한</systembackground.simple>
     <systembackground.randomvideo>랜덤 비디오</systembackground.randomvideo>
     <systembackground.randomfanart>랜덤 팬아트</systembackground.randomfanart>

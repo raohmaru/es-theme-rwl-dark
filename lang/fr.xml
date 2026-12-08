@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>Consoles</systembackground.consoles>
     <systembackground.miniconsoles>Mini consoles</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Contrôleurs Carbon</systembackground.carboncontrollers>
+    <systembackground.controllers>Contrôleurs</systembackground.controllers>
     <systembackground.simple>Simple</systembackground.simple>
     <systembackground.randomvideo>Vidéo aléatoire</systembackground.randomvideo>
     <systembackground.randomfanart>Fanart aléatoire</systembackground.randomfanart>

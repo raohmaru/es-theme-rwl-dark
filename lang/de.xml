@@ -42,7 +42,7 @@
     <!-- Standardeinstellung für kleine Bildschirme ändern -->
     <systembackground.consoles>Videospiele</systembackground.consoles>
     <systembackground.miniconsoles>Mini-Videospiele</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Kohlenstoffsteuerung</systembackground.carboncontrollers>
+    <systembackground.controllers>Kohlenstoffsteuerung</systembackground.controllers>
     <systembackground.simple>Einfach</systembackground.simple>
     <systembackground.randomvideo>Zufälliges Video</systembackground.randomvideo>
     <systembackground.randomfanart>Zufällige Fanart</systembackground.randomfanart>

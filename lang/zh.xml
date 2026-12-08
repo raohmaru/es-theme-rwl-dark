@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>视频游戏</systembackground.consoles>
     <systembackground.miniconsoles>迷你视频游戏</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Carbon选项</systembackground.carboncontrollers>
+    <systembackground.controllers>Carbon选项</systembackground.controllers>
     <systembackground.simple>简易</systembackground.simple>
     <systembackground.randomvideo>随机视频</systembackground.randomvideo>
     <systembackground.randomfanart>随机扇形图</systembackground.randomfanart>

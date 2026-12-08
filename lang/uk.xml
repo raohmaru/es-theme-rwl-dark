@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>відео ігри</systembackground.consoles>
     <systembackground.miniconsoles>міні відеоігри</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>контролю вуглецю</systembackground.carboncontrollers>
+    <systembackground.controllers>контролю вуглецю</systembackground.controllers>
     <systembackground.simple>просто</systembackground.simple>
     <systembackground.randomvideo>випадкове відео</systembackground.randomvideo>
     <systembackground.randomfanart>випадковий фанарт</systembackground.randomfanart>

@@ -29,10 +29,10 @@
     <no>No</no>
     <!-- Subset options for screen / System view -->
     <systemViewName>System visualisation</systemViewName>
-    <systemview.darkened>Shaded</systemview.darkened>
-    <systemview.gridName>Image Grid</systemview.gridName>
-    <systemview.horizontal>Horizontal</systemview.horizontal>
-    <systemview.transparent>Transparent</systemview.transparent>
+    <systemview.darkened>Horizontal Dark</systemview.darkened>
+    <systemview.gridName>Grid</systemview.gridName>
+    <systemview.horizontal>Horizontal Light</systemview.horizontal>
+    <systemview.transparent>Horizontal Transparent</systemview.transparent>
     <systemview.simple>Simple</systemview.simple>
     <systemview.vertical>Vertical</systemview.vertical>
     <systemview.wheel>Carousel</systemview.wheel>
@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>Video games</systembackground.consoles>
     <systembackground.miniconsoles>Mini video games</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Carbon controls</systembackground.carboncontrollers>
+    <systembackground.controllers>Controllers</systembackground.controllers>
     <systembackground.simple>Simple</systembackground.simple>
     <systembackground.randomvideo>Random video</systembackground.randomvideo>
     <systembackground.randomfanart>Random fanart</systembackground.randomfanart>

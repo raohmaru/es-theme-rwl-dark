@@ -42,7 +42,7 @@
      <!-- change default for small screens -->
     <systembackground.consoles>Βιντεοπαιχνίδια</systembackground.consoles>
     <systembackground.miniconsoles>Μίνι βιντεοπαιχνίδια</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Στοιχεία ελέγχου άνθρακα</systembackground.carboncontrollers>
+    <systembackground.controllers>Στοιχεία ελέγχου άνθρακα</systembackground.controllers>
     <systembackground.simple>Απλό</systembackground.simple>
     <systembackground.randomvideo>Τυχαίο βίντεο</systembackground.randomvideo>
     <systembackground.randomfanart>τυχαία τέχνη θαυμαστών</systembackground.randomfanart>

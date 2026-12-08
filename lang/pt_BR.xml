@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>Videogames</systembackground.consoles>
     <systembackground.miniconsoles>Mini videogames</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Controles de carbono</systembackground.carboncontrollers>
+    <systembackground.controllers>Controles</systembackground.controllers>
     <systembackground.simple>Simples</systembackground.simple>
     <systembackground.randomvideo>Vídeo aleatório</systembackground.randomvideo>
     <systembackground.randomfanart>Fã-arte aleatória</systembackground.randomfanart>

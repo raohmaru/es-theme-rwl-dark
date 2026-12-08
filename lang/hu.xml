@@ -42,7 +42,7 @@
     <!-- kis képernyők alapértelmezett beállításai -->
     <systembackground.consoles>Videójátékok</systembackground.consoles>
     <systembackground.miniconsoles>Mini videójátékok</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Carbon kontroll</systembackground.carboncontrollers>
+    <systembackground.controllers>Kontroll</systembackground.controllers>
     <systembackground.simple>Egyszerű</systembackground.simple>
     <systembackground.randomvideo>Véletlen videó</systembackground.randomvideo>
     <systembackground.randomfanart>Véletlen fanart</systembackground.randomfanart>

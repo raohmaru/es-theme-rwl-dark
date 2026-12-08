@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>ビデオゲーム</systembackground.consoles>
     <systembackground.miniconsoles>ミニゲーム</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>カーボンコントロール</systembackground.carboncontrollers>
+    <systembackground.controllers>ゲームパッド</systembackground.controllers>
     <systembackground.simple>シンプル</systembackground.simple>
     <systembackground.randomvideo>ランダムビデオ</systembackground.randomvideo>
     <systembackground.randomfanart>ランダムファンアート</systembackground.randomfanart>

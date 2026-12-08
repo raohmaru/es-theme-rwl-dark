@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>Консоли</systembackground.consoles>
     <systembackground.miniconsoles>Консоли (уменьшено)</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Элементы управления Carbon</systembackground.carboncontrollers>
+    <systembackground.controllers>Элементы управления Carbon</systembackground.controllers>
     <systembackground.simple>Простой</systembackground.simple>
     <systembackground.randomvideo>Случайное видео</systembackground.randomvideo>
     <systembackground.randomfanart>Случайный фанарт</systembackground.randomfanart>

@@ -42,7 +42,7 @@
     <!-- change default for small screens -->
     <systembackground.consoles>Video spelletjes</systembackground.consoles>
     <systembackground.miniconsoles>Minivideospelletjes</systembackground.miniconsoles>
-    <systembackground.carboncontrollers>Bediening op koolstof</systembackground.carboncontrollers>
+    <systembackground.controllers>Bediening op koolstof</systembackground.controllers>
     <systembackground.simple>Eenvoudige</systembackground.simple>
     <systembackground.randomvideo>Willekeurige video</systembackground.randomvideo>
     <systembackground.randomfanart>Willekeurige fanart</systembackground.randomfanart>

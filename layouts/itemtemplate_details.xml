@@ -45,7 +45,7 @@ originally based on: "simple" by nils bonenberger
               <separator>6</separator>
               <image name="favoriteIcon">
                 <visible>{game:favorite}</visible>
-                <path>./../resources/fontoverrides/F006.png</path>
+                <path>${themePath}/resources/fontoverrides/F006.png</path>
                 <pos>0.5</pos>
                 <origin>0.5</origin>
                 <maxSize>1</maxSize>
@@ -73,7 +73,7 @@ originally based on: "simple" by nils bonenberger
                 </storyboard>
               </text>
               <image>
-                <path>./../resources/fontoverrides/F091.png</path>
+                <path>${themePath}/resources/fontoverrides/F091.png</path>
                 <pos>0.5</pos>
                 <origin>0.5</origin>
                 <maxSize>1</maxSize>
@@ -84,7 +84,7 @@ originally based on: "simple" by nils bonenberger
                 <padding>0 6</padding>
               </image>
               <image>
-                <path>./../resources/fontoverrides/F0C7.png</path>
+                <path>${themePath}/resources/fontoverrides/F0C7.png</path>
                 <pos>0.5</pos>
                 <origin>0.5</origin>
                 <maxSize>1</maxSize>

@@ -117,7 +117,7 @@ originally based on: "simple" by nils bonenberger
                   <stackpanel name="panelFav" orientation="vertical" w="{grid:h} * 0.25" separator="4">
                     <image name="favoriteIcon">
                       <!--<visible>{game:favorite}</visible>-->
-                      <path>./../resources/fontoverrides/F006.png</path>
+                      <path>${themePath}/resources/fontoverrides/F006.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -128,7 +128,7 @@ originally based on: "simple" by nils bonenberger
                     </image>
                     <image>
                       <visible>{game:folder}</visible>
-                      <path>./../resources/fontoverrides/F07C.png</path>
+                      <path>${themePath}/resources/fontoverrides/F07C.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -136,7 +136,7 @@ originally based on: "simple" by nils bonenberger
                       <color>FFFFFFFF</color>
                     </image>
                     <image>
-                      <path>./../resources/fontoverrides/F091.png</path>
+                      <path>${themePath}/resources/fontoverrides/F091.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -146,7 +146,7 @@ originally based on: "simple" by nils bonenberger
                       <color>FFFFFFFF</color>
                     </image>
                     <image>
-                      <path>./../resources/fontoverrides/F0C7.png</path>
+                      <path>${themePath}/resources/fontoverrides/F0C7.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>

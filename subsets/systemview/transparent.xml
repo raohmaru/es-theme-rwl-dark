@@ -33,9 +33,9 @@
     </image>
     <image name="logo" region="us">
       <path>${themePath}/art/logos/us/${system.theme}.png</path>
-      <path>./../logos/us/${system.theme}-w.png</path>
+      <path>${themePath}/logos/us/${system.theme}-w.png</path>
       <path>${themePath}/art/logos/us/${system.theme}.svg</path>
-      <path>./../logos/us/${system.theme}-w.svg</path>
+      <path>${themePath}/logos/us/${system.theme}-w.svg</path>
     </image>
     <image name="CenterFade" extra="true">
       <tile>false</tile>

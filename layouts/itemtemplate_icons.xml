@@ -216,7 +216,7 @@ originally based on: "simple" by nils bonenberger
             <reverse>true</reverse>
             <image name="favoriteIcon">
               <visible>{game:favorite}</visible>
-              <path>./../resources/fontoverrides/F006.png</path>
+              <path>${themePath}/resources/fontoverrides/F006.png</path>
               <pos>0 0</pos>
               <origin>0 0</origin>
               <maxSize>1 1</maxSize>

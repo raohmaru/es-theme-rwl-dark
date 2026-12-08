@@ -209,7 +209,7 @@
                   <stackpanel name="panelFav" orientation="vertical" w="{grid:h} * 0.21" separator="4">
                     <image name="favoriteIcon" if="!${favoriteSystem}">
                       <visible>{game:favorite}</visible>
-                      <path>./../resources/fontoverrides/F006.png</path>
+                      <path>${themePath}/resources/fontoverrides/F006.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -220,7 +220,7 @@
                     </image>
                     <image if="${system.cheevos}">
                       <visible>{game:cheevos} &amp;&amp; {system:showCheevos}</visible>
-                      <path>./../resources/fontoverrides/F091.png</path>
+                      <path>${themePath}/resources/fontoverrides/F091.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -231,7 +231,7 @@
                     </image>
                     <image>
                       <visible>{game:hasManual} &amp;&amp; {system:showManual}</visible>
-                      <path>./../resources/fontoverrides/F02D.png</path>
+                      <path>${themePath}/resources/fontoverrides/F02D.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -242,7 +242,7 @@
                     </image>
                     <image>
                       <visible>{game:savestate} &amp;&amp; {system:showSaveStates}</visible>
-                      <path>./../resources/fontoverrides/F0C7.png</path>
+                      <path>${themePath}/resources/fontoverrides/F0C7.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -253,7 +253,7 @@
                     </image>
                     <image>
                       <visible>{game:gunGame} &amp;&amp; {system:showGun}</visible>
-                      <path>./../resources/fontoverrides/F05B.png</path>
+                      <path>${themePath}/resources/fontoverrides/F05B.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>
@@ -264,7 +264,7 @@
                     </image>
                     <image>
                       <visible>{game:wheelGame} &amp;&amp; {system:showWheel}</visible>
-                      <path>./../resources/fontoverrides/F1B9.png</path>
+                      <path>${themePath}/resources/fontoverrides/F1B9.png</path>
                       <pos>0 0</pos>
                       <origin>0 0</origin>
                       <maxSize>1 1</maxSize>

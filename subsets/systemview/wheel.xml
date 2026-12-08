@@ -79,7 +79,7 @@
       <pos>0.22 0.25</pos>
       <size>0.43 0.36</size>
       <origin>0.5 0.5</origin>
-      <path>./../darkwheel.png</path>
+      <path>${themePath}/art/darkwheel.png</path>
       <zIndex>12</zIndex>
     </image>
     <text name="systemInfo">
@@ -97,7 +97,7 @@
       <size>0.40 1</size>
       <pos>0.2 1</pos>
       <origin>1 1</origin>
-      <path>./../centerfade_v.png</path>
+      <path>${themePath}/art/centerfade_v.png</path>
       <color>${centerFadeColor}</color>
       <zIndex>11</zIndex>
     </image>

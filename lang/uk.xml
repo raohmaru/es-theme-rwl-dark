@@ -32,7 +32,6 @@
     <systemview.darkened>затемнений</systemview.darkened>
     <systemview.gridName>Сітка зображень</systemview.gridName>
     <systemview.horizontal>Горизонтальний</systemview.horizontal>
-    <systemview.legacy>Спадщина</systemview.legacy>
     <systemview.transparent>Прозорий</systemview.transparent>
     <systemview.simple>просто</systemview.simple>
     <systemview.vertical>Вертикальний</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>відео ігри</systembackground.consoles>
     <systembackground.miniconsoles>міні відеоігри</systembackground.miniconsoles>
     <systembackground.carboncontrollers>контролю вуглецю</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Спадщина</systembackground.carbonlegacy>
     <systembackground.simple>просто</systembackground.simple>
     <systembackground.randomvideo>випадкове відео</systembackground.randomvideo>
     <systembackground.randomfanart>випадковий фанарт</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>вертикальний</systemview.vertical>
     <systemview.wheel>карусель</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>спадок</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Ефекти розмиття</subset.blurfx>
       <!-- Subset options for help -->

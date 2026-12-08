@@ -32,7 +32,6 @@
     <systemview.darkened>シェーディング</systemview.darkened>
     <systemview.gridName>イメージ・グリッド</systemview.gridName>
     <systemview.horizontal>水平</systemview.horizontal>
-    <systemview.legacy>レガシー</systemview.legacy>
     <systemview.transparent>透明</systemview.transparent>
     <systemview.simple>プレーン</systemview.simple>
     <systemview.vertical>縦長</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>ビデオゲーム</systembackground.consoles>
     <systembackground.miniconsoles>ミニゲーム</systembackground.miniconsoles>
     <systembackground.carboncontrollers>カーボンコントロール</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>レガシー</systembackground.carbonlegacy>
     <systembackground.simple>シンプル</systembackground.simple>
     <systembackground.randomvideo>ランダムビデオ</systembackground.randomvideo>
     <systembackground.randomfanart>ランダムファンアート</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>垂直</systemview.vertical>
     <systemview.wheel>カルーセル</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>レガシー</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>ぼかし効果</subset.blurfx>
     <!-- Subset options for help -->

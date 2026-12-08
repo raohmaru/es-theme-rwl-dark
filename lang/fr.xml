@@ -32,7 +32,6 @@
     <systemview.darkened>Sombre</systemview.darkened>
     <systemview.gridName>Grille d'images</systemview.gridName>
     <systemview.horizontal>Horizontal</systemview.horizontal>
-    <systemview.legacy>Legacy</systemview.legacy>
     <systemview.transparent>Transparent</systemview.transparent>
     <systemview.simple>Simple</systemview.simple>
     <systemview.vertical>Vertical</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Consoles</systembackground.consoles>
     <systembackground.miniconsoles>Mini consoles</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Contrôleurs Carbon</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Legacy</systembackground.carbonlegacy>
     <systembackground.simple>Simple</systembackground.simple>
     <systembackground.randomvideo>Vidéo aléatoire</systembackground.randomvideo>
     <systembackground.randomfanart>Fanart aléatoire</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>vertical</systemview.vertical>
     <systemview.wheel>carrousel</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>legacy</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Effets de flou</subset.blurfx>
       <!-- Subset options for help -->

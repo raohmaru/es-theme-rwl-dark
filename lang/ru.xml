@@ -32,7 +32,6 @@
     <systemview.darkened>Затененные</systemview.darkened>
     <systemview.gridName>Сетка изображений</systemview.gridName>
     <systemview.horizontal>Горизонтальная</systemview.horizontal>
-    <systemview.legacy>Устаревший</systemview.legacy>
     <systemview.transparent>Прозрачный</systemview.transparent>
     <systemview.simple>Обычный</systemview.simple>
     <systemview.vertical>Вертикальный</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Консоли</systembackground.consoles>
     <systembackground.miniconsoles>Консоли (уменьшено)</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Элементы управления Carbon</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Устаревший</systembackground.carbonlegacy>
     <systembackground.simple>Простой</systembackground.simple>
     <systembackground.randomvideo>Случайное видео</systembackground.randomvideo>
     <systembackground.randomfanart>Случайный фанарт</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>вертикальный</systemview.vertical>
     <systemview.wheel>карусель</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>устаревший</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Эффекты размытия</subset.blurfx>
     <!-- Subset options for help -->

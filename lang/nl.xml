@@ -32,7 +32,6 @@
     <systemview.darkened>Gearceerd</systemview.darkened>
     <systemview.gridName>Afbeelding raster</systemview.gridName>
     <systemview.horizontal>Horizontaal</systemview.horizontal>
-    <systemview.legacy>Bestaand</systemview.legacy>
     <systemview.transparent>Transparant</systemview.transparent>
     <systemview.simple>Gewoon</systemview.simple>
     <systemview.vertical>Verticaal</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Video spelletjes</systembackground.consoles>
     <systembackground.miniconsoles>Minivideospelletjes</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Bediening op koolstof</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Oude</systembackground.carbonlegacy>
     <systembackground.simple>Eenvoudige</systembackground.simple>
     <systembackground.randomvideo>Willekeurige video</systembackground.randomvideo>
     <systembackground.randomfanart>Willekeurige fanart</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>verticaal</systemview.vertical>
     <systemview.wheel>carrousel</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>oude</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Vervagingseffecten</subset.blurfx>
     <!-- Subset options for help -->

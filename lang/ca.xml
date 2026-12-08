@@ -32,7 +32,6 @@
     <systemview.darkened>Enfosquit</systemview.darkened>
     <systemview.gridName>Quadrícula d'imatges</systemview.gridName>
     <systemview.horizontal>Horitzontal</systemview.horizontal>
-    <systemview.legacy>Llegat</systemview.legacy>
     <systemview.transparent>Transparent</systemview.transparent>
     <systemview.simple>Simple</systemview.simple>
     <systemview.vertical>Vertical</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Videojocs</systembackground.consoles>
     <systembackground.miniconsoles>Mini videojocs</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Controls de carboni</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Llegat</systembackground.carbonlegacy>
     <systembackground.simple>Simple</systembackground.simple>
     <systembackground.randomvideo>Vídeo aleatori</systembackground.randomvideo>
     <systembackground.randomfanart>Fanart aleatori</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>vertical</systemview.vertical>
     <systemview.wheel>carrusel</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>llegat</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Efectes de desenfocament</subset.blurfx>
     <!-- Subset options for help -->

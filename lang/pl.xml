@@ -32,7 +32,6 @@
     <systemview.darkened>Przyciemniony</systemview.darkened>
     <systemview.gridName>Siatka obrazów</systemview.gridName>
     <systemview.horizontal>Poziomy</systemview.horizontal>
-    <systemview.legacy>Starsza wersja</systemview.legacy>
     <systemview.transparent>Przejrzysty</systemview.transparent>
     <systemview.simple>Prosty</systemview.simple>
     <systemview.vertical>Pionowy</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Gry wideo</systembackground.consoles>
     <systembackground.miniconsoles>Mini gry wideo</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Kontrolery Carbon</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Starsza wersja</systembackground.carbonlegacy>
     <systembackground.simple>Proste</systembackground.simple>
     <systembackground.randomvideo>Losowe wideo</systembackground.randomvideo>
     <systembackground.randomfanart>Losowy fanart</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>Pionowy</systemview.vertical>
     <systemview.wheel>Karuzela</systemview.wheel>
     <!-- Naprawa dla Starszej wersji w opcjach Widoku systemu: kolory systemInfo muszą zostać przywrócone po zastosowaniu podzbioru systembackground -->
-    <systemview.legacy>Starsza wersja</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Efekty rozmycia</subset.blurfx>
     <!-- Opcje pomocy -->

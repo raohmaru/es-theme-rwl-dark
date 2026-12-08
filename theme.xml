@@ -46,7 +46,6 @@ languages and missing systems (batocera v36): by maioni
     <systemViewName>System view</systemViewName>
     <systemview.darkened>darkened</systemview.darkened>
     <systemview.horizontal>horizontal</systemview.horizontal>
-    <systemview.legacy>legacy</systemview.legacy>
     <systemview.transparent>transparent</systemview.transparent>
     <systemview.simple>simple</systemview.simple>
     <systemview.vertical>vertical</systemview.vertical>
@@ -127,7 +126,6 @@ languages and missing systems (batocera v36): by maioni
     <include name="darkened" displayName="${systemview.darkened}">./subsets/systemview/horizontaldark.xml</include>
     <include name="imagegrid" displayName="${systemview.gridName}">./subsets/systemview/imagegrid.xml</include>
     <include name="horizontal" displayName="${systemview.horizontal}">./subsets/systemview/horizontal.xml</include>
-    <include name="legacy" displayName="${systemview.legacy}" tinyScreen="false">./subsets/systemview/legacy.xml</include>
     <include name="transparent" displayName="${systemview.transparent}" tinyScreen="false">./subsets/systemview/transparent.xml</include>
     <include name="simple" displayName="${systemview.simple}">./subsets/systemview/verticalone.xml</include>
     <include name="vertical"  displayName="${systemview.vertical}">./subsets/systemview/vertical.xml</include>
@@ -141,7 +139,6 @@ languages and missing systems (batocera v36): by maioni
     <include name="consoles" displayName="${systembackground.consoles}">./subsets/systembackground/batomachines.xml</include>
     <include name="mini-consoles" displayName="${systembackground.miniconsoles}">./subsets/systembackground/consoles.xml</include> <!-- tinyScreen="true" -->
     <include name="carbon controllers" displayName="${systembackground.carboncontrollers}">./subsets/systembackground/animatedbackgroundsubset.xml</include>
-    <include name="carbon legacy" displayName="${systembackground.carbonlegacy}">./subsets/systembackground/carbon.xml</include>
     <include name="simple" displayName="${systembackground.simple}">./subsets/systembackground/simple.xml</include>
     <include name="random video" displayName="${systembackground.randomvideo}">./subsets/systembackground/video.xml</include>
     <include name="random fanart" displayName="${systembackground.randomfanart}">./subsets/systembackground/fanart.xml</include>
@@ -155,8 +152,6 @@ languages and missing systems (batocera v36): by maioni
   <include subset="systemview" name="simple" displayName="${systemview.simple}">./subsets/systemview/controllersizefix.xml</include>
   <include subset="systemview" name="vertical" displayName="${systemview.vertical}">./subsets/systemview/controllersizefix.xml</include>
   <include subset="systemview" name="wheel" displayName="${systemview.wheel}">./subsets/systemview/controllersizefix.xml</include>
-  <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-  <include subset="systemview" name="legacy" displayName="${systemview.legacy}">./subsets/systemview/legacyfix.xml</include>
 
   <!-- Common views  -->
   <include>./views/common.xml</include>

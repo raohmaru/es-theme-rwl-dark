@@ -32,7 +32,6 @@
     <systemview.darkened>어두워진</systemview.darkened>
     <systemview.gridName>이미지 그리드</systemview.gridName>
     <systemview.horizontal>수평의</systemview.horizontal>
-    <systemview.legacy>유산</systemview.legacy>
     <systemview.transparent>투명한</systemview.transparent>
     <systemview.simple>단순한</systemview.simple>
     <systemview.vertical>수직의</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>비디오 게임</systembackground.consoles>
     <systembackground.miniconsoles>미니 비디오 게임</systembackground.miniconsoles>
     <systembackground.carboncontrollers>탄소 제어</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>유산</systembackground.carbonlegacy>
     <systembackground.simple>단순한</systembackground.simple>
     <systembackground.randomvideo>랜덤 비디오</systembackground.randomvideo>
     <systembackground.randomfanart>랜덤 팬아트</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>수직의</systemview.vertical>
     <systemview.wheel>회전 목마</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>유산</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>흐림 효과</subset.blurfx>
     <!-- Subset options for help -->

@@ -32,7 +32,6 @@
     <systemview.darkened>مظلمة</systemview.darkened> <!-- don't sure --> 
     <systemview.gridName>Image Grid</systemview.gridName>
     <systemview.horizontal>أفقي</systemview.horizontal>
-    <systemview.legacy>إرث</systemview.legacy>         <!-- don't sure -->
     <systemview.transparent>الشفافية</systemview.transparent>
     <systemview.simple>البسطاء</systemview.simple>  <!-- don't sure -->
     <systemview.vertical>رَأسِيّ</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>ألعاب الفيديو</systembackground.consoles>
     <systembackground.miniconsoles>ألعاب الفيديو المصغرة</systembackground.miniconsoles>
     <systembackground.carboncontrollers>متحكمات الكربون</systembackground.carboncontrollers> <!-- don't sure -->
-    <systembackground.carbonlegacy>إرث</systembackground.carbonlegacy> <!-- don't sure -->
     <systembackground.simple>البسطاء</systembackground.simple><!-- don't sure -->
     <systembackground.randomvideo>فيديو عشوائي</systembackground.randomvideo>
     <systembackground.randomfanart>فن هواة عشوائي</systembackground.randomfanart>
@@ -60,8 +58,7 @@
     <systemview.vertical>رَأسِيّ</systemview.vertical>
     <systemview.wheel>مستدير</systemview.wheel> <!-- don't sure -->
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>إرث</systemview.legacy> <!-- don't sure -->
-     <!-- Subset options for blur effects -->
+    <!-- Subset options for blur effects -->
      <subset.blurfx>Blur Effects</subset.blurfx>
       <!-- Subset options for help -->
     <helpSubsetName>أيقونات المساعدة</helpSubsetName>

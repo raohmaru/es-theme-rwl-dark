@@ -32,7 +32,6 @@
     <systemview.darkened>Σκουρόχρωμο</systemview.darkened>
     <systemview.gridName>Πλέγμα εικόνας</systemview.gridName>
     <systemview.horizontal>Οριζόντια</systemview.horizontal>
-    <systemview.legacy>Κληρονομιά</systemview.legacy>
     <systemview.transparent>Διαφανές</systemview.transparent>
     <systemview.simple>Απλό</systemview.simple>
     <systemview.vertical>Κατακόρυφο</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Βιντεοπαιχνίδια</systembackground.consoles>
     <systembackground.miniconsoles>Μίνι βιντεοπαιχνίδια</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Στοιχεία ελέγχου άνθρακα</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Παλαιού τύπου</systembackground.carbonlegacy>
     <systembackground.simple>Απλό</systembackground.simple>
     <systembackground.randomvideo>Τυχαίο βίντεο</systembackground.randomvideo>
     <systembackground.randomfanart>τυχαία τέχνη θαυμαστών</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>κάθετο</systemview.vertical>
     <systemview.wheel>καρουσέλ</systemview.wheel>
     <!-- Επιλογή Fix for Legacy στο υποσύνολο systemview : τα χρώματα systemInfo πρέπει να αποκατασταθούν μετά την εφαρμογή του υποσυνόλου systembackground -->
-    <systemview.legacy>κληρονομιά</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>Εφέ θαμπώματος</subset.blurfx>
     <!-- Επιλογές υποσυνόλου για βοήθεια -->

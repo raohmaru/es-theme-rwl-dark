@@ -32,7 +32,6 @@
     <systemview.darkened>阴影</systemview.darkened>
     <systemview.gridName>图像网格</systemview.gridName>
     <systemview.horizontal>横向</systemview.horizontal>
-    <systemview.legacy>经典</systemview.legacy>
     <systemview.transparent>透明</systemview.transparent>
     <systemview.simple>简易</systemview.simple>
     <systemview.vertical>垂直</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>视频游戏</systembackground.consoles>
     <systembackground.miniconsoles>迷你视频游戏</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Carbon选项</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>经典</systembackground.carbonlegacy>
     <systembackground.simple>简易</systembackground.simple>
     <systembackground.randomvideo>随机视频</systembackground.randomvideo>
     <systembackground.randomfanart>随机扇形图</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>垂直</systemview.vertical>
     <systemview.wheel>旋转</systemview.wheel>
     <!-- Fix for Legacy option in systemview subset : systemInfo colors have to be restored after applying systembackground subset -->
-    <systemview.legacy>经典</systemview.legacy>
     <!-- Subset options for blur effects -->
     <subset.blurfx>模糊效果</subset.blurfx>
     <!-- Subset options for help -->

@@ -32,7 +32,6 @@
     <systemview.darkened>Sötétebb</systemview.darkened>
     <systemview.gridName>Képrács</systemview.gridName>
     <systemview.horizontal>Vízszintes</systemview.horizontal>
-    <systemview.legacy>Hagyományos</systemview.legacy>
     <systemview.transparent>Átlátszó</systemview.transparent>
     <systemview.simple>Egyszerű</systemview.simple>
     <systemview.vertical>Függőleges</systemview.vertical>
@@ -44,7 +43,6 @@
     <systembackground.consoles>Videójátékok</systembackground.consoles>
     <systembackground.miniconsoles>Mini videójátékok</systembackground.miniconsoles>
     <systembackground.carboncontrollers>Carbon kontroll</systembackground.carboncontrollers>
-    <systembackground.carbonlegacy>Hagyományos</systembackground.carbonlegacy>
     <systembackground.simple>Egyszerű</systembackground.simple>
     <systembackground.randomvideo>Véletlen videó</systembackground.randomvideo>
     <systembackground.randomfanart>Véletlen fanart</systembackground.randomfanart>
@@ -60,7 +58,6 @@
     <systemview.vertical>függőleges</systemview.vertical>
     <systemview.wheel>körforgó</systemview.wheel>
     <!-- Javítás a hagyományos beállításhoz a rendszernézetben: a rendszerinformációs színeket vissza kell állítani a rendszer háttér alkalmazása után -->
-    <systemview.legacy>hagyományos</systemview.legacy>
     <!-- Beállítások az elmosási effektusokhoz -->
     <subset.blurfx>Elmosás effektus</subset.blurfx>
     <!-- Beállítások segítséghez -->
